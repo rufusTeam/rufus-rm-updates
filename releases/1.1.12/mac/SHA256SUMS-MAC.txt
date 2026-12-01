@@ -1,0 +1,7 @@
+9734709325cdab3cdc3413b77e4cadd613085c1aadefd59a639253c7f8defa4a  RELEASE-NOTES-1.1.12-MAC-EN.md
+ae34584bd481b99353499ac19d3ced27c2ed7f1838040d9b61de9b36878e6235  RELEASE-SOURCES-1.1.12-MAC.json
+9d1c50eacf93d0a351eeaa8535e8aba85574b6a0057fd0076b5eaddf6cd854d9  RUFUS-Race-Manager-1.1.12-arm64.dmg
+462ede0f55819351efa66ecac7d2f07c1da8656faa5bd950ecb0d9f008092c19  RUFUS-Race-Manager-1.1.12-arm64.dmg.blockmap
+04e1ce50f2768e7c71ca8f2d499042573cb0bb4b264df4efd26a48d22b78435d  RUFUS-Race-Manager-1.1.12-x64.dmg
+2187f6dd09c2987df58be786bbca1b00aeae00c03ebbd1d3ddad37b16cf6f02c  RUFUS-Race-Manager-1.1.12-x64.dmg.blockmap
+f70b4a92cd9e890ec9afe16478acdd7d65e0736bcb2f9f3879d985b2b530695d  latest-mac.yml

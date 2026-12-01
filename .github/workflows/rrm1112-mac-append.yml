@@ -1,0 +1,43 @@
+name: RRM 1.1.12 append accepted Mac assets
+on:
+  push:
+    branches: [codex/rrm1112-mac-append-20261201]
+    paths:
+      - .github/workflows/rrm1112-mac-append.yml
+      - releases/1.1.12/mac/**
+permissions:
+  contents: read
+concurrency:
+  group: rrm1112-mac-append
+  cancel-in-progress: false
+jobs:
+  append:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify frozen publication inputs
+        run: |
+          printf '%s\n' \
+            '3ba2d1f0a1f7ec6be4729eee224369c28db00543da4e983d27d6c59c26bb3d5a  releases/1.1.12/mac/publication-plan.json' \
+            '1727f8b263ea64b14238f4314ca462ceb06ce55b36db0c1cbb010bf1fb2aef86  releases/1.1.12/mac/publication-go.json' \
+            '81b2277bf87b4e8c1987349eb948a95a91820c665d62d5c328bc4bf29e55d2b5  releases/1.1.12/mac/publish_mac.py' \
+            '606f725acfcb476e73e84ee599181c5e7bb16e89bf1ea2493cd1e8bd19a34875  releases/1.1.12/mac/test_publication_guards.py' | sha256sum --check --strict
+      - name: Check publication guards
+        run: python3 -B releases/1.1.12/mac/test_publication_guards.py
+      - name: Append only Mac assets to the existing stable release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B releases/1.1.12/mac/publish_mac.py
+      - name: Retain verified publication receipt
+        if: ${{ success() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rrm1112-mac-publication-receipt
+          path: releases/1.1.12/mac/publication-receipt.json
+          retention-days: 30
+          if-no-files-found: error
