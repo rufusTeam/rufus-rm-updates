@@ -1,4 +1,4 @@
-name: Accepted RRM 1.1.11 Mac draft publication
+name: Archived RRM 1.1.11 Mac draft publication
 on:
   push:
     branches: [codex/rrm1111-mac-publish-20261201]
@@ -12,16 +12,18 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1111-mac-publish-20261201' }}
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Require accepted plan and publisher checksums before activation
+      - name: Archived after verified Mac draft publication
+        run: exit 1 # Explicitly disabled; any further publication requires a new reviewed plan.
+      - name: Verify archived plan and publisher checksums
         run: |
           printf '%s\n' \
             '75eb5dc0994cd0b9f6db467effb0967e1b66a163e1eab4f57e45ac31f0ffcfa5  releases/1.1.11/mac/publication-plan.json' \

@@ -1,29 +1,16 @@
-# RRM 1.1.11 Mac publication preparation
+# RRM 1.1.11 Mac publication verified
 
-This publisher is prepared but disabled. Do not activate it until both exact
-Mac packages have passed signature/notarization/content/native checks and the
-coordinator accepts their QA and hashes. The final plan and publisher checksums
-must be pinned in the workflow before changing its job to write permission.
+Eight accepted Mac assets were uploaded to new S3 versioned keys with `If-None-Match: *`. Full anonymous downloads matched every accepted size and SHA256. Both Mac aliases were replaced using destination `IfMatch` and source `CopySourceIfMatch`; MIME type, cache policy, ACL, tags and AES256 encryption were preserved. Full anonymous alias downloads also matched.
 
-The authorized scope is eight Mac assets in a new draft `v1.1.11`. Windows will
-follow separately. Stable/latest remains `v1.1.10` until the later Windows close.
-No historical asset, release body or Windows alias may change in this pass.
+GitHub draft `v1.1.11`, release ID `464624989`, contains exactly the same eight Mac assets. Workflow run [46629689351](https://github.com/rufusTeam/rufus-rm-updates/actions/runs/46629689351) succeeded from commit `3ed4f3f0bcebcf3360b3fd128264dcd9f585bb34`; all eight authenticated draft downloads were checked in full. These are not public GitHub downloads. The workflow is now archived, disabled and read-only.
 
-Before a GitHub mutation the publisher downloads and checks all eight accepted
-S3 versioned objects, and checks the protected releases. It creates at most one
-draft and does not retry uncertain POST requests. A subsequent run must first
-reconcile any existing draft/assets; mismatching size/digest/state fails closed.
-`latest-mac.yml` is uploaded last. Draft asset bodies are verified with the API's
-authenticated download endpoint. Redirects carry no Authorization header and are
-restricted to GitHub's release-asset hosts. These are not public GitHub downloads.
+Windows packaging/publication follows separately. The stable/latest GitHub release remains `v1.1.10` (ID `458713908`). All 14 assets and metadata of each protected release `v1.1.10`, `v1.1.9` and `v1.1.8` are unchanged. The Windows S3 alias retained its original metadata/ACL/tags and complete body.
 
-S3 aliases are a separate operation: privately back up the existing full bodies
-and metadata/ACL/tags, create versioned objects with `If-None-Match: *`, verify
-complete anonymous downloads, then replace only the two Mac aliases with the
-reviewed destination `If-Match` and source guard. Preserve content type, caching,
-ACL, tags and encryption, and verify complete anonymous alias bodies afterward.
-Do not retry uncertain writes without a fresh readback.
+Public Mac downloads:
 
-Tests are local and synthetic; they do not prove a live GitHub publication or
-an S3 write. Accepted package/source/QA manifests and later receipts identify the
-actual operations. Do not commit credentials, signed URLs, raw logs or profiles.
+- [Apple silicon](https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/rufus-race-manager-latest-mac-arm64.dmg)
+- [Intel](https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/rufus-race-manager-latest-mac-x64.dmg)
+
+Install over the existing application and retain the profile and pending changes. `RELEASE-SOURCES-1.1.11-MAC.json` records package/native QA, exact source pins and limits. It separates build reference `4a640be02659e91c0ce0bde43af6c58ddd9c3f81`, production Git closure `651ef2326c553f458ed2d9aa7e943626d0b2a949`, and accepted production runtime source `764c97bd561cb339037d782130bf562c9c4cd02b`.
+
+`publication-receipt.json` records the verified GitHub draft. `s3-publication-receipt.json` records complete publication checks. Private legacy alias bodies, signed URLs and original QA/profile evidence remain outside this repository. No production race edit, reset, capture, Results/Progress publication, ordinary upload HTTP ACK or customer queue recovery was performed or inferred by this publication.

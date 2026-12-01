@@ -1,0 +1,119 @@
+{
+  "status": "DRAFT_VERIFIED_MAC_ONLY",
+  "releaseId": 464624989,
+  "tag": "v1.1.11",
+  "draft": true,
+  "prerelease": false,
+  "stableLatestUnchanged": 458713908,
+  "assets": [
+    {
+      "id": 816968661,
+      "name": "latest-mac.yml",
+      "size": 538,
+      "digest": "sha256:0c67aebd06c088aff12fc14aacdb5100f42b415be0e1d045bd7c987036df83e2",
+      "updated_at": "2026-12-01T10:45:36Z"
+    },
+    {
+      "id": 816967778,
+      "name": "RELEASE-NOTES-1.1.11-MAC-EN.md",
+      "size": 989,
+      "digest": "sha256:25a7fecb0fdda3ee566a8110817b695de2697e22837a1bffab05f9e850ccb3c8",
+      "updated_at": "2026-12-01T10:45:23Z"
+    },
+    {
+      "id": 816967816,
+      "name": "RELEASE-SOURCES-1.1.11-MAC.json",
+      "size": 5187,
+      "digest": "sha256:623a10b3568a0ce627f2521ccbdf14eb896d1a0fa383173d0c3fd19aca5b3049",
+      "updated_at": "2026-12-01T10:45:23Z"
+    },
+    {
+      "id": 816967858,
+      "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg",
+      "size": 115380513,
+      "digest": "sha256:7ffff97bef3affbc7bdfbf688a31fb0fa3ede8a8f937c5f5f6c82d3c0967ed48",
+      "updated_at": "2026-12-01T10:45:29Z"
+    },
+    {
+      "id": 816968206,
+      "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg.blockmap",
+      "size": 121426,
+      "digest": "sha256:8e5b2c334ef96ebf4b0f1693a7f9bcab1b8e5ef4eab312b1907ae3d97d9eb675",
+      "updated_at": "2026-12-01T10:45:30Z"
+    },
+    {
+      "id": 816968293,
+      "name": "RUFUS-Race-Manager-1.1.11-x64.dmg",
+      "size": 121795203,
+      "digest": "sha256:267d0bb376375aee6f5333ca57fc53347b214d9d2bf343684967ce9cb30e08e9",
+      "updated_at": "2026-12-01T10:45:34Z"
+    },
+    {
+      "id": 816968592,
+      "name": "RUFUS-Race-Manager-1.1.11-x64.dmg.blockmap",
+      "size": 127472,
+      "digest": "sha256:d72bb9d0266e2322d2097fe94849302c5f33933ffd5dc491f0198837d6c84895",
+      "updated_at": "2026-12-01T10:45:35Z"
+    },
+    {
+      "id": 816968618,
+      "name": "SHA256SUMS-MAC.txt",
+      "size": 698,
+      "digest": "sha256:6f531f168e77eb081ad740ac0566ab2cec7844986d31753a2b37453e2bd4f98a",
+      "updated_at": "2026-12-01T10:45:36Z"
+    }
+  ],
+  "macAuthenticatedDraftDownloads": [
+    {
+      "name": "RELEASE-NOTES-1.1.11-MAC-EN.md",
+      "bytes": 989,
+      "sha256": "25a7fecb0fdda3ee566a8110817b695de2697e22837a1bffab05f9e850ccb3c8",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "RELEASE-SOURCES-1.1.11-MAC.json",
+      "bytes": 5187,
+      "sha256": "623a10b3568a0ce627f2521ccbdf14eb896d1a0fa383173d0c3fd19aca5b3049",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg",
+      "bytes": 115380513,
+      "sha256": "7ffff97bef3affbc7bdfbf688a31fb0fa3ede8a8f937c5f5f6c82d3c0967ed48",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg.blockmap",
+      "bytes": 121426,
+      "sha256": "8e5b2c334ef96ebf4b0f1693a7f9bcab1b8e5ef4eab312b1907ae3d97d9eb675",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.11-x64.dmg",
+      "bytes": 121795203,
+      "sha256": "267d0bb376375aee6f5333ca57fc53347b214d9d2bf343684967ce9cb30e08e9",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.11-x64.dmg.blockmap",
+      "bytes": 127472,
+      "sha256": "d72bb9d0266e2322d2097fe94849302c5f33933ffd5dc491f0198837d6c84895",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "SHA256SUMS-MAC.txt",
+      "bytes": 698,
+      "sha256": "6f531f168e77eb081ad740ac0566ab2cec7844986d31753a2b37453e2bd4f98a",
+      "authenticatedDraftDownload": true
+    },
+    {
+      "name": "latest-mac.yml",
+      "bytes": 538,
+      "sha256": "0c67aebd06c088aff12fc14aacdb5100f42b415be0e1d045bd7c987036df83e2",
+      "authenticatedDraftDownload": true
+    }
+  ],
+  "protectedReleasesUnchanged": true,
+  "publicGithubDownloadsClaimed": false,
+  "publicationCommit": "3ed4f3f0bcebcf3360b3fd128264dcd9f585bb34"
+}

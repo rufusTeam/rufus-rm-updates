@@ -1,0 +1,114 @@
+{
+  "status": "VERIFIED_MAC_S3_AND_GITHUB_DRAFT",
+  "version": "1.1.11",
+  "verifiedAtUtc": "2026-12-01T10:48:40.012Z",
+  "github": {
+    "releaseId": 464624989,
+    "draft": true,
+    "tag": "v1.1.11",
+    "assets": 8,
+    "fullAuthenticatedDraftDownloads": 8,
+    "publicationCommit": "3ed4f3f0bcebcf3360b3fd128264dcd9f585bb34",
+    "workflowRunId": 46629689351,
+    "workflowRunConclusion": "success",
+    "latestUnchanged": 458713908,
+    "protectedReleaseIds": [
+      458713908,
+      454687283,
+      450687888
+    ],
+    "protectedHistoricalAssetsUnchanged": 42,
+    "publicGithubDownloadsClaimed": false
+  },
+  "s3": {
+    "bucket": "rufus-electron-app-downloads",
+    "prefix": "releases/1.1.11/mac-20261201-ed593ca/",
+    "versionedAssets": [
+      {
+        "name": "RELEASE-NOTES-1.1.11-MAC-EN.md",
+        "bytes": 989,
+        "sha256": "25a7fecb0fdda3ee566a8110817b695de2697e22837a1bffab05f9e850ccb3c8"
+      },
+      {
+        "name": "RELEASE-SOURCES-1.1.11-MAC.json",
+        "bytes": 5187,
+        "sha256": "623a10b3568a0ce627f2521ccbdf14eb896d1a0fa383173d0c3fd19aca5b3049"
+      },
+      {
+        "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg",
+        "bytes": 115380513,
+        "sha256": "7ffff97bef3affbc7bdfbf688a31fb0fa3ede8a8f937c5f5f6c82d3c0967ed48"
+      },
+      {
+        "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg.blockmap",
+        "bytes": 121426,
+        "sha256": "8e5b2c334ef96ebf4b0f1693a7f9bcab1b8e5ef4eab312b1907ae3d97d9eb675"
+      },
+      {
+        "name": "RUFUS-Race-Manager-1.1.11-x64.dmg",
+        "bytes": 121795203,
+        "sha256": "267d0bb376375aee6f5333ca57fc53347b214d9d2bf343684967ce9cb30e08e9"
+      },
+      {
+        "name": "RUFUS-Race-Manager-1.1.11-x64.dmg.blockmap",
+        "bytes": 127472,
+        "sha256": "d72bb9d0266e2322d2097fe94849302c5f33933ffd5dc491f0198837d6c84895"
+      },
+      {
+        "name": "SHA256SUMS-MAC.txt",
+        "bytes": 698,
+        "sha256": "6f531f168e77eb081ad740ac0566ab2cec7844986d31753a2b37453e2bd4f98a"
+      },
+      {
+        "name": "latest-mac.yml",
+        "bytes": 538,
+        "sha256": "0c67aebd06c088aff12fc14aacdb5100f42b415be0e1d045bd7c987036df83e2"
+      }
+    ],
+    "versionedFullAnonymousDownloads": 8,
+    "creationCondition": "If-None-Match: *",
+    "aliasCopyConditions": [
+      "IfMatch destination ETag",
+      "CopySourceIfMatch source ETag"
+    ],
+    "macAliases": [
+      {
+        "key": "rufus-race-manager-latest-mac-arm64.dmg",
+        "bytes": 115380513,
+        "sha256": "7ffff97bef3affbc7bdfbf688a31fb0fa3ede8a8f937c5f5f6c82d3c0967ed48",
+        "etag": "\"ade4da72a71bd7cb97e1876ef13a7e67\"",
+        "fullAnonymousDownloadVerified": true
+      },
+      {
+        "key": "rufus-race-manager-latest-mac-x64.dmg",
+        "bytes": 121795203,
+        "sha256": "267d0bb376375aee6f5333ca57fc53347b214d9d2bf343684967ce9cb30e08e9",
+        "etag": "\"d70be32254fb79759d5b28885b333eb0\"",
+        "fullAnonymousDownloadVerified": true
+      }
+    ],
+    "preserved": [
+      "ContentType",
+      "CacheControl",
+      "ACL grants and owner",
+      "tags",
+      "AES256 encryption"
+    ],
+    "fullLegacyAliasBackupsRetainedLocally": true,
+    "windowsAliasUnchanged": {
+      "key": "rufus-race-manager-latest.exe",
+      "bytes": 101311544,
+      "sha256": "599e41b8e9bc07669fd6a165fc85c69c8bfe7b340c9093ce5ffc48c0e4a3f66d",
+      "etag": "\"83a30c410bb29a1e2b894a98226a8e41\"",
+      "headAclTagsUnchanged": true,
+      "fullAnonymousDownloadVerified": true
+    }
+  },
+  "limits": [
+    "GitHub release remains a draft until coordinated Windows close; authenticated draft downloads are verified, not public GitHub downloads.",
+    "S3 Mac aliases and all eight versioned objects are public and full downloads verified.",
+    "No physical Intel machine; x64 QA used Rosetta.",
+    "No new Google sign-in, online updater install or ordinary upload HTTP ACK measured.",
+    "No customer queue recovery, production race edit, reset, capture or Results/Progress publication performed."
+  ]
+}
