@@ -61,17 +61,32 @@
     "packageArm64": "PASS signature/notarization/staple/Gatekeeper/DMG/native pending/backend startup; 74 signed-payload regressions passed with zero skips",
     "packageX64": "PASS same package/native gates through Rosetta; 74 signed-payload regressions passed with zero skips",
     "bothAsarSha256": "39935336e458f21d93834402395fc01e6d8a92dead9744a7ba9ebd11f60c6f78",
-    "productionUiReview": "PENDING; publication remains disabled"
+    "productionUiReview": "PASS by coordinator via native CUA on installed production 1.1.11: authenticated PARTNER session with 76 events; Pause immediate and retained after normal Cmd-Q/reopen; Live retained after normal Cmd-Q/reopen; final Live/Connected/UpToDate, zero pending changes and 0 B. Existing Results, race dashboard and finish checkpoint data visible; auto-publish unchecked.",
+    "profilePreservation": "12,370 profile files identical before first upgraded launch according to installation receipt; no uninstall/profile reset.",
+    "powerSyncDownloadContract": "Production active v7, SELECT _id AS id, * FROM Participants WHERE company_api_token = auth.user_id(); read-only verification, no rules mutation."
   },
   "verificationLimits": [
-    "Production application UI review remains pending; not approved for publication yet.",
     "Intel execution was through Rosetta, not physical Intel hardware.",
     "No new human Google sign-in or full online updater installation claimed.",
     "No production race data, results/progress publication, reset or MCP grant created for package QA.",
     "No ordinary upload HTTP ACK or customer queue recovery inferred.",
     "Focused counts overlap; no global test/lint/typecheck green assertion.",
-    "Backend/Journey/web promotion is coordinated separately; source reference alone does not establish a deployed revision."
+    "Backend build reference and accepted production Git/runtime closure are distinct; native Mac QA does not independently establish other service deployments.",
+    "Production native QA used existing race data only; no results/progress publish, reset, capture or passing was created. Final zero pending is not an ordinary upload HTTP ACK measurement."
   ],
+  "productionClosure": {
+    "backend2GitCommit": "651ef2326c553f458ed2d9aa7e943626d0b2a949",
+    "backend2RuntimeVersionReference": "764c97bd561cb339037d782130bf562c9c4cd02b",
+    "buildReferenceIsDeployedRevision": false,
+    "note": "The backend build reference remains 4a640be02659e91c0ce0bde43af6c58ddd9c3f81; production Git closure651ef2326c553f458ed2d9aa7e943626d0b2a949 and accepted runtime source764c97bd561cb339037d782130bf562c9c4cd02b are distinct."
+  },
+  "nativeQaEvidence": {
+    "authority": "Coordinating agent explicit operational GO after native QA",
+    "application": "/Applications/RUFUS Race Manager.app",
+    "version": "1.1.11",
+    "receipt": "receipts/production-native-ui-acceptance.json",
+    "powerSyncReceipt": "receipts/powersync-production-download-contract.json"
+  },
   "releaseState": "Mac draft; Windows packaging/publication follows separately.",
   "publicGithubDownloadsClaimed": false,
   "rawLogsProfilesTokensOrSignedUrlsExported": false

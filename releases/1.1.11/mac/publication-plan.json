@@ -4,7 +4,7 @@
   "tag": "v1.1.11",
   "draft": true,
   "prerelease": false,
-  "macQaAccepted": false,
+  "macQaAccepted": true,
   "electronSourceCommit": "ed593ca513bb66a1cbb05ee11a6170be132058e0",
   "s3Prefix": "https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/releases/1.1.11/mac-20261201-ed593ca/",
   "macAssets": [
@@ -15,8 +15,8 @@
     },
     {
       "name": "RELEASE-SOURCES-1.1.11-MAC.json",
-      "bytes": 3588,
-      "sha256": "3e10a22bdbec6a1e29e6567e0f09b012ec43f5afdba361a79c8ca1339b7d90ad"
+      "bytes": 5187,
+      "sha256": "623a10b3568a0ce627f2521ccbdf14eb896d1a0fa383173d0c3fd19aca5b3049"
     },
     {
       "name": "RUFUS-Race-Manager-1.1.11-arm64.dmg",
@@ -41,7 +41,7 @@
     {
       "name": "SHA256SUMS-MAC.txt",
       "bytes": 698,
-      "sha256": "4193259896f56a9a91d971d993cd210a3b61a1da959e9f3c20d88dee34f8821f"
+      "sha256": "6f531f168e77eb081ad740ac0566ab2cec7844986d31753a2b37453e2bd4f98a"
     },
     {
       "name": "latest-mac.yml",

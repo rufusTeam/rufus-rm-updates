@@ -1,4 +1,4 @@
-name: Prepared RRM 1.1.11 Mac draft publication
+name: Accepted RRM 1.1.11 Mac draft publication
 on:
   push:
     branches: [codex/rrm1111-mac-publish-20261201]
@@ -12,17 +12,21 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: ${{ false }}
+    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1111-mac-publish-20261201' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
-      contents: read
+      contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
       - name: Require accepted plan and publisher checksums before activation
-        run: exit 1 # Root must review final QA/hash manifest and replace this guard.
+        run: |
+          printf '%s\n' \
+            '75eb5dc0994cd0b9f6db467effb0967e1b66a163e1eab4f57e45ac31f0ffcfa5  releases/1.1.11/mac/publication-plan.json' \
+            'e3d4a33b56e7319e8afee14663f33aa2de453e19e3769ed5c85cd50919bee0c2  releases/1.1.11/mac/publish_mac.py' \
+            '696c4e6ab19b099e21b940623f2ecd98d13f92a2357b1ade2d8b9cc35f855f25  releases/1.1.11/mac/test_publication_guards.py' | sha256sum --check --strict
       - name: Check protected release and asset guards
         run: python3 -B releases/1.1.11/mac/test_publication_guards.py
       - name: Verify accepted S3 bodies and create only the Mac draft
