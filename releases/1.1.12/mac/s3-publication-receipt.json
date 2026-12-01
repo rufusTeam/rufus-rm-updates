@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "version": "1.1.12",
+  "releaseId": 465243934,
+  "workflowRunId": 46732408713,
+  "planSha256": "3ba2d1f0a1f7ec6be4729eee224369c28db00543da4e983d27d6c59c26bb3d5a",
+  "sourceManifestSha256": "ae34584bd481b99353499ac19d3ced27c2ed7f1838040d9b61de9b36878e6235",
+  "macAliases": [
+    {
+      "key": "rufus-race-manager-latest-mac-arm64.dmg",
+      "bytes": 115382712,
+      "sha256": "9d1c50eacf93d0a351eeaa8535e8aba85574b6a0057fd0076b5eaddf6cd854d9",
+      "metadata": {
+        "sha256": "9d1c50eacf93d0a351eeaa8535e8aba85574b6a0057fd0076b5eaddf6cd854d9",
+        "version": "1.1.12",
+        "architecture": "arm64",
+        "sourcecommit": "6d88797c246cd6e226a7de144af0200c7eb5dfeb"
+      },
+      "cacheControl": "no-cache,max-age=0,must-revalidate",
+      "serverSideEncryption": "AES256",
+      "aclAndTagsPreserved": true
+    },
+    {
+      "key": "rufus-race-manager-latest-mac-x64.dmg",
+      "bytes": 121807841,
+      "sha256": "04e1ce50f2768e7c71ca8f2d499042573cb0bb4b264df4efd26a48d22b78435d",
+      "metadata": {
+        "sha256": "04e1ce50f2768e7c71ca8f2d499042573cb0bb4b264df4efd26a48d22b78435d",
+        "version": "1.1.12",
+        "architecture": "x64",
+        "sourcecommit": "6d88797c246cd6e226a7de144af0200c7eb5dfeb"
+      },
+      "cacheControl": "no-cache,max-age=0,must-revalidate",
+      "serverSideEncryption": "AES256",
+      "aclAndTagsPreserved": true
+    }
+  ],
+  "windowsAliasUnchanged": true,
+  "windowsAssetsUnchanged": true,
+  "historicalReleasesUnchanged": true,
+  "publicAliasDownloads": [
+    {
+      "label": "final-public-mac-arm64",
+      "method": "GET",
+      "status": 200,
+      "bytes": 115382712,
+      "sha256": "9d1c50eacf93d0a351eeaa8535e8aba85574b6a0057fd0076b5eaddf6cd854d9",
+      "etag": "\"559d6c4f7e6f03974f2b23a28d78abb0\"",
+      "checksumSHA256": null,
+      "contentType": "application/x-apple-diskimage",
+      "at": "2026-12-01T20:04:37.906Z"
+    },
+    {
+      "label": "final-public-mac-x64",
+      "method": "GET",
+      "status": 200,
+      "bytes": 121807841,
+      "sha256": "04e1ce50f2768e7c71ca8f2d499042573cb0bb4b264df4efd26a48d22b78435d",
+      "etag": "\"f0e816bc403194a6ff3d43498089c1da\"",
+      "checksumSHA256": null,
+      "contentType": "application/x-apple-diskimage",
+      "at": "2026-12-01T20:04:46.116Z"
+    },
+    {
+      "label": "final-public-windows-read-only-control",
+      "method": "GET",
+      "status": 200,
+      "bytes": 101374928,
+      "sha256": "f6191b774ee658a848344751fd200c3a0fbfe9e239c444d13386f6daffaaa52b",
+      "etag": "\"b99dd9124519dd7f6b9adfe3bc34f95e\"",
+      "checksumSHA256": null,
+      "contentType": "application/octet-stream",
+      "at": "2026-12-01T20:04:53.844Z"
+    }
+  ],
+  "s3VersionedObjectsVerified": 8,
+  "publicGithubDownloadsVerified": 14,
+  "publicationCommit": "8d4d5174b5edba8723a5db415db5174e48bf7f8d"
+}

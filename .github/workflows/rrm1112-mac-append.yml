@@ -1,10 +1,6 @@
-name: RRM 1.1.12 append accepted Mac assets
+name: Archived RRM 1.1.12 Mac append publication
 on:
-  push:
-    branches: [codex/rrm1112-mac-append-20261201]
-    paths:
-      - .github/workflows/rrm1112-mac-append.yml
-      - releases/1.1.12/mac/**
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
@@ -12,14 +8,17 @@ concurrency:
   cancel-in-progress: false
 jobs:
   append:
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
+      - name: Archived after verified successful publication
+        run: exit 1 # Explicitly inactive; any new publication requires a new reviewed plan.
       - name: Verify frozen publication inputs
         run: |
           printf '%s\n' \

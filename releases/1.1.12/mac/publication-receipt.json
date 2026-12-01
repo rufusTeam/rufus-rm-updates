@@ -1,0 +1,268 @@
+{
+  "status": "MAC_APPENDED_TO_EXISTING_STABLE_RELEASE_VERIFIED",
+  "releaseId": 465243934,
+  "tag": "v1.1.12",
+  "draft": false,
+  "prerelease": false,
+  "stableLatestReleaseId": 465243934,
+  "windowsAssetsUnchanged": true,
+  "protectedReleasesUnchanged": true,
+  "publicDownloads": [
+    {
+      "name": "RELEASE-NOTES-1.1.12-MAC-EN.md",
+      "bytes": 530,
+      "sha256": "9734709325cdab3cdc3413b77e4cadd613085c1aadefd59a639253c7f8defa4a",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RELEASE-NOTES-1.1.12-WINDOWS-EN.md",
+      "bytes": 494,
+      "sha256": "7d4152d9a261491d73e4ea780a36088e8d2085be809f0703d65db9d23f3f9fec",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RELEASE-SOURCES-1.1.12-MAC.json",
+      "bytes": 9327,
+      "sha256": "ae34584bd481b99353499ac19d3ced27c2ed7f1838040d9b61de9b36878e6235",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RELEASE-SOURCES-1.1.12-WINDOWS.json",
+      "bytes": 2046,
+      "sha256": "bce181495544806f8d0fd9182a1deab47897ed11cc96342593e53ac7e1e4bd76",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.12-arm64.dmg",
+      "bytes": 115382712,
+      "sha256": "9d1c50eacf93d0a351eeaa8535e8aba85574b6a0057fd0076b5eaddf6cd854d9",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.12-arm64.dmg.blockmap",
+      "bytes": 121269,
+      "sha256": "462ede0f55819351efa66ecac7d2f07c1da8656faa5bd950ecb0d9f008092c19",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.12-x64.dmg",
+      "bytes": 121807841,
+      "sha256": "04e1ce50f2768e7c71ca8f2d499042573cb0bb4b264df4efd26a48d22b78435d",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.12-x64.dmg.blockmap",
+      "bytes": 128510,
+      "sha256": "2187f6dd09c2987df58be786bbca1b00aeae00c03ebbd1d3ddad37b16cf6f02c",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-Setup-1.1.12.exe",
+      "bytes": 101374928,
+      "sha256": "f6191b774ee658a848344751fd200c3a0fbfe9e239c444d13386f6daffaaa52b",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "RUFUS-Race-Manager-Setup-1.1.12.exe.blockmap",
+      "bytes": 104458,
+      "sha256": "d92d7e23ac2e2e9a41db08a48307e1c9a4aff151de4ad147f4e56428d455c49c",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "SHA256SUMS-MAC.txt",
+      "bytes": 698,
+      "sha256": "7e1539e6e71448b68b22ffbaf32aff22d83e5ba01791facb2cb71cc4dc474530",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "SHA256SUMS-WINDOWS.txt",
+      "bytes": 493,
+      "sha256": "98bc32f497393b2c62ac9b110471bee1111a896063c44bda62cd149f91970054",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "latest-mac.yml",
+      "bytes": 533,
+      "sha256": "f70b4a92cd9e890ec9afe16478acdd7d65e0736bcb2f9f3879d985b2b530695d",
+      "publicUnauthenticated": true
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 368,
+      "sha256": "dd0a0bb4ea5a21d43ed41f737f542036b30de6ffdac26e797ea51720da80f049",
+      "publicUnauthenticated": true
+    }
+  ],
+  "assets": [
+    {
+      "id": 818995526,
+      "name": "latest-mac.yml",
+      "size": 533,
+      "digest": "sha256:f70b4a92cd9e890ec9afe16478acdd7d65e0736bcb2f9f3879d985b2b530695d",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:59:07Z",
+      "updated_at": "2026-12-01T19:59:07Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/latest-mac.yml",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818748783,
+      "name": "latest.yml",
+      "size": 368,
+      "digest": "sha256:dd0a0bb4ea5a21d43ed41f737f542036b30de6ffdac26e797ea51720da80f049",
+      "state": "uploaded",
+      "created_at": "2026-12-01T18:47:49Z",
+      "updated_at": "2026-12-01T18:47:50Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/latest.yml",
+      "content_type": "text/yaml",
+      "label": ""
+    },
+    {
+      "id": 818994353,
+      "name": "RELEASE-NOTES-1.1.12-MAC-EN.md",
+      "size": 530,
+      "digest": "sha256:9734709325cdab3cdc3413b77e4cadd613085c1aadefd59a639253c7f8defa4a",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:58:49Z",
+      "updated_at": "2026-12-01T19:58:50Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RELEASE-NOTES-1.1.12-MAC-EN.md",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818748894,
+      "name": "RELEASE-NOTES-1.1.12-WINDOWS-EN.md",
+      "size": 494,
+      "digest": "sha256:7d4152d9a261491d73e4ea780a36088e8d2085be809f0703d65db9d23f3f9fec",
+      "state": "uploaded",
+      "created_at": "2026-12-01T18:47:52Z",
+      "updated_at": "2026-12-01T18:47:52Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RELEASE-NOTES-1.1.12-WINDOWS-EN.md",
+      "content_type": "text/markdown",
+      "label": ""
+    },
+    {
+      "id": 818994404,
+      "name": "RELEASE-SOURCES-1.1.12-MAC.json",
+      "size": 9327,
+      "digest": "sha256:ae34584bd481b99353499ac19d3ced27c2ed7f1838040d9b61de9b36878e6235",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:58:50Z",
+      "updated_at": "2026-12-01T19:58:51Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RELEASE-SOURCES-1.1.12-MAC.json",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818748993,
+      "name": "RELEASE-SOURCES-1.1.12-WINDOWS.json",
+      "size": 2046,
+      "digest": "sha256:bce181495544806f8d0fd9182a1deab47897ed11cc96342593e53ac7e1e4bd76",
+      "state": "uploaded",
+      "created_at": "2026-12-01T18:47:54Z",
+      "updated_at": "2026-12-01T18:47:54Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RELEASE-SOURCES-1.1.12-WINDOWS.json",
+      "content_type": "application/json",
+      "label": ""
+    },
+    {
+      "id": 818994487,
+      "name": "RUFUS-Race-Manager-1.1.12-arm64.dmg",
+      "size": 115382712,
+      "digest": "sha256:9d1c50eacf93d0a351eeaa8535e8aba85574b6a0057fd0076b5eaddf6cd854d9",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:58:52Z",
+      "updated_at": "2026-12-01T19:58:56Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RUFUS-Race-Manager-1.1.12-arm64.dmg",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818994916,
+      "name": "RUFUS-Race-Manager-1.1.12-arm64.dmg.blockmap",
+      "size": 121269,
+      "digest": "sha256:462ede0f55819351efa66ecac7d2f07c1da8656faa5bd950ecb0d9f008092c19",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:58:57Z",
+      "updated_at": "2026-12-01T19:58:57Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RUFUS-Race-Manager-1.1.12-arm64.dmg.blockmap",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818994988,
+      "name": "RUFUS-Race-Manager-1.1.12-x64.dmg",
+      "size": 121807841,
+      "digest": "sha256:04e1ce50f2768e7c71ca8f2d499042573cb0bb4b264df4efd26a48d22b78435d",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:58:58Z",
+      "updated_at": "2026-12-01T19:59:04Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RUFUS-Race-Manager-1.1.12-x64.dmg",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818995418,
+      "name": "RUFUS-Race-Manager-1.1.12-x64.dmg.blockmap",
+      "size": 128510,
+      "digest": "sha256:2187f6dd09c2987df58be786bbca1b00aeae00c03ebbd1d3ddad37b16cf6f02c",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:59:05Z",
+      "updated_at": "2026-12-01T19:59:05Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RUFUS-Race-Manager-1.1.12-x64.dmg.blockmap",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818748344,
+      "name": "RUFUS-Race-Manager-Setup-1.1.12.exe",
+      "size": 101374928,
+      "digest": "sha256:f6191b774ee658a848344751fd200c3a0fbfe9e239c444d13386f6daffaaa52b",
+      "state": "uploaded",
+      "created_at": "2026-12-01T18:47:40Z",
+      "updated_at": "2026-12-01T18:47:45Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RUFUS-Race-Manager-Setup-1.1.12.exe",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818748696,
+      "name": "RUFUS-Race-Manager-Setup-1.1.12.exe.blockmap",
+      "size": 104458,
+      "digest": "sha256:d92d7e23ac2e2e9a41db08a48307e1c9a4aff151de4ad147f4e56428d455c49c",
+      "state": "uploaded",
+      "created_at": "2026-12-01T18:47:47Z",
+      "updated_at": "2026-12-01T18:47:48Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/RUFUS-Race-Manager-Setup-1.1.12.exe.blockmap",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818995478,
+      "name": "SHA256SUMS-MAC.txt",
+      "size": 698,
+      "digest": "sha256:7e1539e6e71448b68b22ffbaf32aff22d83e5ba01791facb2cb71cc4dc474530",
+      "state": "uploaded",
+      "created_at": "2026-12-01T19:59:06Z",
+      "updated_at": "2026-12-01T19:59:06Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/SHA256SUMS-MAC.txt",
+      "content_type": "application/octet-stream",
+      "label": ""
+    },
+    {
+      "id": 818749275,
+      "name": "SHA256SUMS-WINDOWS.txt",
+      "size": 493,
+      "digest": "sha256:98bc32f497393b2c62ac9b110471bee1111a896063c44bda62cd149f91970054",
+      "state": "uploaded",
+      "created_at": "2026-12-01T18:47:56Z",
+      "updated_at": "2026-12-01T18:47:57Z",
+      "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.12/SHA256SUMS-WINDOWS.txt",
+      "content_type": "text/plain",
+      "label": ""
+    }
+  ],
+  "planSha256": "3ba2d1f0a1f7ec6be4729eee224369c28db00543da4e983d27d6c59c26bb3d5a",
+  "publicationCommit": "8d4d5174b5edba8723a5db415db5174e48bf7f8d"
+}
