@@ -193,7 +193,12 @@ def main():
         body = request(API + "/releases/assets/" + str(actual[asset["name"]]["id"]), token=token, octet=True)
         assert len(body) == asset["bytes"] and sha256(body) == asset["sha256"]
         downloads.append({"name": asset["name"], "bytes": len(body), "sha256": sha256(body), "authenticatedDraftDownload": True})
+    accepted_assets = sorted((asset_snapshot(a) for a in current["assets"]), key=lambda a: a["id"])
     verify_protected(plan, token)
+    current = api("/releases/" + str(release_id), token)
+    final_assets = check_draft(current, plan, publication_commit)
+    assert set(final_assets) == ASSET_NAMES
+    assert sorted((asset_snapshot(a) for a in current["assets"]), key=lambda a: a["id"]) == accepted_assets
     receipt = {"status": "DRAFT_VERIFIED_MAC_ONLY", "releaseId": release_id, "tag": TAG,
                "draft": True, "prerelease": False, "stableLatestUnchanged": plan["expectedLatestReleaseId"],
                "assets": [asset_snapshot(a) for a in current["assets"]],
