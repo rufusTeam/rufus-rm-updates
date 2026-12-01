@@ -1,0 +1,31 @@
+name: Prepared RRM 1.1.11 Mac draft publication
+on:
+  push:
+    branches: [codex/rrm1111-mac-publish-20261201]
+    paths:
+      - .github/workflows/rrm1111-mac-publish.yml
+      - releases/1.1.11/mac/**
+permissions:
+  contents: read
+concurrency:
+  group: rrm1111-mac-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: ${{ false }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Require accepted plan and publisher checksums before activation
+        run: exit 1 # Root must review final QA/hash manifest and replace this guard.
+      - name: Check protected release and asset guards
+        run: python3 -B releases/1.1.11/mac/test_publication_guards.py
+      - name: Verify accepted S3 bodies and create only the Mac draft
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B releases/1.1.11/mac/publish_mac.py
