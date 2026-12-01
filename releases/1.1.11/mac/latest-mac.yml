@@ -1,0 +1,11 @@
+version: 1.1.11
+files:
+  - url: RUFUS-Race-Manager-1.1.11-arm64.dmg
+    sha512: hZdlGjafX29P8pMB+ABFqj4ytLlOIpmdBx6SAc7qq9SRQCnbAPgeTOrRiFvgz8cRQWRigvJwB21ztyRB01D5yQ==
+    size: 115380513
+  - url: RUFUS-Race-Manager-1.1.11-x64.dmg
+    sha512: MrLVuGzaDDkw1Poc6IKjSVa4H7pnT9vkrVxHKNMDCuF5NOEOk9BvxkqH93tnqsojNb8LRYoEZ6zfZ+93c4Ykug==
+    size: 121795203
+path: RUFUS-Race-Manager-1.1.11-x64.dmg
+sha512: MrLVuGzaDDkw1Poc6IKjSVa4H7pnT9vkrVxHKNMDCuF5NOEOk9BvxkqH93tnqsojNb8LRYoEZ6zfZ+93c4Ykug==
+releaseDate: '2026-12-01T09:20:34.440841+00:00'
