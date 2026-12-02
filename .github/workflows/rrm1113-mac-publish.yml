@@ -1,10 +1,6 @@
 name: Reviewed RRM 1.1.13 Mac-only publication
 on:
-  push:
-    branches:
-      - codex/rrm1113-mac-publisher-20261202
-    paths:
-      - releases/1.1.13/mac/publication-go.json
+  workflow_dispatch:
 permissions:
   contents: read
 concurrency:
@@ -13,11 +9,11 @@ concurrency:
 jobs:
   publish:
     # Root removes only the initial false after QA, freezes inputs and pins all five hashes.
-    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1113-mac-publisher-20261202' && github.event_name == 'push' }}
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
-      contents: write
+      contents: read
     env:
       RRM_PUBLICATION_PLAN_SHA256: 4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec
       RRM_PUBLICATION_GO_SHA256: 33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa

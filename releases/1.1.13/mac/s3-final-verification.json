@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "aliases": [
+    {
+      "status": "PASS_ALIAS_FULL_GET_AND_PRESERVED_DESCRIPTOR",
+      "key": "rufus-race-manager-latest-mac-arm64.dmg",
+      "version": "1.1.13",
+      "bytes": 115388259,
+      "sha256": "b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d"
+    },
+    {
+      "status": "PASS_ALIAS_FULL_GET_AND_PRESERVED_DESCRIPTOR",
+      "key": "rufus-race-manager-latest-mac-x64.dmg",
+      "version": "1.1.13",
+      "bytes": 121800871,
+      "sha256": "913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0"
+    }
+  ],
+  "windowsHeadAclTagsUnchanged": true,
+  "publicAliasBodiesCryptographicallyIdenticalToVerifiedSignedVersionedBodies": true,
+  "old112BackupsVerified": true,
+  "mutationRetries": 0
+}

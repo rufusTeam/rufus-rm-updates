@@ -1,0 +1,61 @@
+{
+  "status": "PASS_ACTUAL_PUBLIC_PLATFORM_SELECTORS",
+  "atUtc": "2026-12-02T23:35:24.314Z",
+  "snapshotSha256": "cfee5d90f300a6cb3e360678c9cbf276613ea2c897e120a269396a1d10bd8a03",
+  "releaseId": 467024919,
+  "protectedReleaseId": 465243934,
+  "rows": [
+    {
+      "selector": "currentProduction",
+      "platform": "darwin",
+      "architecture": "arm64",
+      "latest": "1.1.13",
+      "from112": "1.1.13",
+      "from111": "1.1.13"
+    },
+    {
+      "selector": "currentProduction",
+      "platform": "darwin",
+      "architecture": "x64",
+      "latest": "1.1.13",
+      "from112": "1.1.13",
+      "from111": "1.1.13"
+    },
+    {
+      "selector": "currentProduction",
+      "platform": "win32",
+      "architecture": "x64",
+      "latest": "1.1.12",
+      "from112": null,
+      "from111": "1.1.12"
+    },
+    {
+      "selector": "previousInstalled112",
+      "platform": "darwin",
+      "architecture": "arm64",
+      "latest": "1.1.13",
+      "from112": "1.1.13",
+      "from111": "1.1.13"
+    },
+    {
+      "selector": "previousInstalled112",
+      "platform": "darwin",
+      "architecture": "x64",
+      "latest": "1.1.13",
+      "from112": "1.1.13",
+      "from111": "1.1.13"
+    },
+    {
+      "selector": "previousInstalled112",
+      "platform": "win32",
+      "architecture": "x64",
+      "latest": "1.1.12",
+      "from112": null,
+      "from111": "1.1.12"
+    }
+  ],
+  "limits": [
+    "Real metadata/selector evaluation; no updater timer/cache/profile/UI/installer invoked.",
+    "No complete online updater installation cycle is claimed."
+  ]
+}

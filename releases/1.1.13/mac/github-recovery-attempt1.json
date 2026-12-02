@@ -1,0 +1,342 @@
+{
+  "status": "STOPPED_REQUIRES_READ_ONLY_REVIEW",
+  "version": "1.1.13",
+  "startedAtUtc": "2026-12-02T23:30:58Z",
+  "steps": [
+    {
+      "step": "INPUTS_ACCEPTED"
+    },
+    {
+      "step": "RECOVERY_INPUTS_ACCEPTED"
+    },
+    {
+      "step": "PINNED_EMPTY_DRAFT_OBSERVED",
+      "releaseId": 467024919
+    },
+    {
+      "step": "PINNED_EMPTY_DRAFT_OBSERVED",
+      "releaseId": 467024919
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824592243,
+      "name": "RELEASE-NOTES-1.1.13-MAC-EN.md"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824592330,
+      "name": "RELEASE-SOURCES-1.1.13-MAC.json"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824592385,
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824592805,
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824592866,
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824593303,
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824593394,
+      "name": "SHA256SUMS-MAC.txt"
+    },
+    {
+      "step": "DRAFT_ASSET_VERIFIED",
+      "assetId": 824593463,
+      "name": "latest-mac.yml"
+    }
+  ],
+  "mutations": [
+    {
+      "label": "UPLOAD:RELEASE-NOTES-1.1.13-MAC-EN.md",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 508,
+      "requestSha256": "5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824592243
+    },
+    {
+      "label": "UPLOAD:RELEASE-SOURCES-1.1.13-MAC.json",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 6741,
+      "requestSha256": "5c76c4f57a8007ddce59c5d0c8750c48b30e8ffd1a2fd40dc66c85171dbdb19e",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824592330
+    },
+    {
+      "label": "UPLOAD:RUFUS-Race-Manager-1.1.13-arm64.dmg",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 115388259,
+      "requestSha256": "b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824592385
+    },
+    {
+      "label": "UPLOAD:RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 121225,
+      "requestSha256": "97dce127a2ef7eeff8180554ef4f0ac2f4daa065f855fc5e27aa3ba30b49004b",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824592805
+    },
+    {
+      "label": "UPLOAD:RUFUS-Race-Manager-1.1.13-x64.dmg",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 121800871,
+      "requestSha256": "913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824592866
+    },
+    {
+      "label": "UPLOAD:RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 128607,
+      "requestSha256": "395fd15ee0865c0949124ff5177fe9c8423ccd1951e1e9f145bbd9a74e47085f",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824593303
+    },
+    {
+      "label": "UPLOAD:SHA256SUMS-MAC.txt",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 698,
+      "requestSha256": "a3f130c5cfa0b4e8605bad04e699de887afdbb8e8c3e7095e8b0e4d8f3829b58",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824593394
+    },
+    {
+      "label": "UPLOAD:latest-mac.yml",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 530,
+      "requestSha256": "ae76ac8efcae93a99487070a1a431276bff5e0eb3a06b788c5a26d4bfa12f0d4",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201,
+      "assetId": 824593463
+    }
+  ],
+  "mutationRetries": 0,
+  "s3Writes": 0,
+  "windowsAssetWrites": 0,
+  "planSha256": "4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec",
+  "goSha256": "33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa",
+  "sourcePins": {
+    "electron": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+    "rrm": "9ccd2da35f91403cf07dbc595ef6fe8e1b88815c",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "updatesTagTargetCommit": "9a65a6a1803a7c24177ba44f90956356e0377cd5",
+  "workflowCommit": "62615bcc924b0b2e82e9f6f12d9e91e6ff7426ef",
+  "recoveryDraftId": 467024919,
+  "recoveryGoSha256": "b37b8ef33cc207046cc90a4bed7e8ce8ba3d0b3bbf314cf4792938824532d23c",
+  "failedAttemptReceiptSha256": "de1e2de74bc19e5e1de3e37fda54f69b2f3e9d2fa9426dba09d142688f9eeb64",
+  "creates": 0,
+  "deletes": 0,
+  "replacements": 0,
+  "originalInputsUnchanged": true,
+  "matchingReleaseListIds": [
+    467024919
+  ],
+  "errorType": "Rejected",
+  "reason": "ASSET_DOWNLOAD_URL",
+  "failedPhase": "DRAFT_ASSET_VERIFIED",
+  "uncertainMutation": false,
+  "recoveryReadOnly": {
+    "automaticMutationRetry": false,
+    "tagStatus": 404,
+    "matchingReleases": [
+      {
+        "id": 467024919,
+        "draft": true,
+        "prerelease": false,
+        "assets": [
+          {
+            "id": 824593463,
+            "name": "latest-mac.yml",
+            "size": 530,
+            "digest": "sha256:ae76ac8efcae93a99487070a1a431276bff5e0eb3a06b788c5a26d4bfa12f0d4",
+            "state": "uploaded"
+          },
+          {
+            "id": 824592243,
+            "name": "RELEASE-NOTES-1.1.13-MAC-EN.md",
+            "size": 508,
+            "digest": "sha256:5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+            "state": "uploaded"
+          },
+          {
+            "id": 824592330,
+            "name": "RELEASE-SOURCES-1.1.13-MAC.json",
+            "size": 6741,
+            "digest": "sha256:5c76c4f57a8007ddce59c5d0c8750c48b30e8ffd1a2fd40dc66c85171dbdb19e",
+            "state": "uploaded"
+          },
+          {
+            "id": 824592385,
+            "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+            "size": 115388259,
+            "digest": "sha256:b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d",
+            "state": "uploaded"
+          },
+          {
+            "id": 824592805,
+            "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+            "size": 121225,
+            "digest": "sha256:97dce127a2ef7eeff8180554ef4f0ac2f4daa065f855fc5e27aa3ba30b49004b",
+            "state": "uploaded"
+          },
+          {
+            "id": 824592866,
+            "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+            "size": 121800871,
+            "digest": "sha256:913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0",
+            "state": "uploaded"
+          },
+          {
+            "id": 824593303,
+            "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+            "size": 128607,
+            "digest": "sha256:395fd15ee0865c0949124ff5177fe9c8423ccd1951e1e9f145bbd9a74e47085f",
+            "state": "uploaded"
+          },
+          {
+            "id": 824593394,
+            "name": "SHA256SUMS-MAC.txt",
+            "size": 698,
+            "digest": "sha256:a3f130c5cfa0b4e8605bad04e699de887afdbb8e8c3e7095e8b0e4d8f3829b58",
+            "state": "uploaded"
+          }
+        ]
+      }
+    ],
+    "protected112Unchanged": true,
+    "pinnedDraftById": {
+      "id": 467024919,
+      "tag_name": "v1.1.13",
+      "name": "RUFUS Race Manager 1.1.13",
+      "body": "# RUFUS Race Manager 1.1.13\n\n- Choose a participant-specific ranking segment in CLASSICAL races, including gun time for elite athletes within the overall classification.\n- Manage Wave starts in CLASSICAL and Time Trial races, with Wave groups and individual start times.\n- Clear international phone validation and accurate save status across participant editors, including when switching tabs.\n\nAvailable for the web app and macOS Apple silicon and Intel. The Windows installer will follow after Windows QA.\n",
+      "draft": true,
+      "prerelease": false,
+      "immutable": false,
+      "target_commitish": "9a65a6a1803a7c24177ba44f90956356e0377cd5",
+      "created_at": "2026-12-02T23:19:06Z",
+      "published_at": null,
+      "html_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/tag/untagged-2d5b5d0ff5ad912dc969",
+      "assets": [
+        {
+          "id": 824592243,
+          "name": "RELEASE-NOTES-1.1.13-MAC-EN.md",
+          "size": 508,
+          "digest": "sha256:5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+          "state": "uploaded",
+          "content_type": "text/plain; charset=utf-8",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/RELEASE-NOTES-1.1.13-MAC-EN.md",
+          "created_at": "2026-12-02T23:31:07Z",
+          "updated_at": "2026-12-02T23:31:07Z"
+        },
+        {
+          "id": 824592330,
+          "name": "RELEASE-SOURCES-1.1.13-MAC.json",
+          "size": 6741,
+          "digest": "sha256:5c76c4f57a8007ddce59c5d0c8750c48b30e8ffd1a2fd40dc66c85171dbdb19e",
+          "state": "uploaded",
+          "content_type": "application/json",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/RELEASE-SOURCES-1.1.13-MAC.json",
+          "created_at": "2026-12-02T23:31:08Z",
+          "updated_at": "2026-12-02T23:31:08Z"
+        },
+        {
+          "id": 824592385,
+          "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+          "size": 115388259,
+          "digest": "sha256:b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d",
+          "state": "uploaded",
+          "content_type": "application/x-apple-diskimage",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/RUFUS-Race-Manager-1.1.13-arm64.dmg",
+          "created_at": "2026-12-02T23:31:09Z",
+          "updated_at": "2026-12-02T23:31:13Z"
+        },
+        {
+          "id": 824592805,
+          "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+          "size": 121225,
+          "digest": "sha256:97dce127a2ef7eeff8180554ef4f0ac2f4daa065f855fc5e27aa3ba30b49004b",
+          "state": "uploaded",
+          "content_type": "application/octet-stream",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+          "created_at": "2026-12-02T23:31:17Z",
+          "updated_at": "2026-12-02T23:31:17Z"
+        },
+        {
+          "id": 824592866,
+          "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+          "size": 121800871,
+          "digest": "sha256:913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0",
+          "state": "uploaded",
+          "content_type": "application/x-apple-diskimage",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/RUFUS-Race-Manager-1.1.13-x64.dmg",
+          "created_at": "2026-12-02T23:31:18Z",
+          "updated_at": "2026-12-02T23:31:21Z"
+        },
+        {
+          "id": 824593303,
+          "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+          "size": 128607,
+          "digest": "sha256:395fd15ee0865c0949124ff5177fe9c8423ccd1951e1e9f145bbd9a74e47085f",
+          "state": "uploaded",
+          "content_type": "application/octet-stream",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+          "created_at": "2026-12-02T23:31:25Z",
+          "updated_at": "2026-12-02T23:31:25Z"
+        },
+        {
+          "id": 824593394,
+          "name": "SHA256SUMS-MAC.txt",
+          "size": 698,
+          "digest": "sha256:a3f130c5cfa0b4e8605bad04e699de887afdbb8e8c3e7095e8b0e4d8f3829b58",
+          "state": "uploaded",
+          "content_type": "text/plain; charset=utf-8",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/SHA256SUMS-MAC.txt",
+          "created_at": "2026-12-02T23:31:26Z",
+          "updated_at": "2026-12-02T23:31:26Z"
+        },
+        {
+          "id": 824593463,
+          "name": "latest-mac.yml",
+          "size": 530,
+          "digest": "sha256:ae76ac8efcae93a99487070a1a431276bff5e0eb3a06b788c5a26d4bfa12f0d4",
+          "state": "uploaded",
+          "content_type": "text/plain; charset=utf-8",
+          "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-2d5b5d0ff5ad912dc969/latest-mac.yml",
+          "created_at": "2026-12-02T23:31:27Z",
+          "updated_at": "2026-12-02T23:31:27Z"
+        }
+      ]
+    }
+  }
+}

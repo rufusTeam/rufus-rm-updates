@@ -1,5 +1,9 @@
 # RRM 1.1.13 — reviewed Mac-only publisher
 
+> Archived after successful publication on 2026-12-02 at23:34:28UTC. Both workflows are disabled and read-only. Release467024919/v1.1.13 is stable/latest with eight verified Mac assets; Windows remains1.1.12 pending its own build. Do not rerun either workflow.
+>
+> The first run created the draft but its first upload was rejected because binary POST used the GET-only octet-stream Accept header. The explicit recovery uploaded and authenticated all eight files, then stopped before publication because the old validator expected final URLs while GitHub still used its normal untagged draft URLs. Root published that same draft once through the authenticated normal GitHub UI, without changing files; independent final API and complete anonymous downloads verified all bodies/IDs, latest/tag and old-release preservation. The UI normalizes release-description LF to CRLF; the LF notes asset and all installers remain exact. Failed receipts are retained.
+
 Preparation status: code/tests/workflow only. No real plan, GO, assets or release ID is frozen by this preparation. The workflow is explicitly inactive (`false && ...`) and all five hash pins are placeholders. Root owns QA, source commits, S3 transfers, activation, publication and archival.
 
 The customer release will be stable/latest with eight Mac assets. Windows continues selecting the accepted 1.1.12 installer until its 1.1.13 handoff is completed. This publisher never creates or relabels Windows assets, replaces existing assets, deletes a release/tag, modifies the previous release, or writes to S3.

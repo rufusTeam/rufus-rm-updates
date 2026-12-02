@@ -1,0 +1,62 @@
+{
+  "status": "STOPPED_REQUIRES_READ_ONLY_REVIEW",
+  "version": "1.1.13",
+  "startedAtUtc": "2026-12-02T23:19:00Z",
+  "steps": [
+    {
+      "step": "INPUTS_ACCEPTED"
+    },
+    {
+      "step": "READY_TO_CREATE",
+      "sourceAssetsVerified": 8
+    },
+    {
+      "step": "DRAFT_CREATED",
+      "releaseId": 467024919
+    }
+  ],
+  "mutations": [
+    {
+      "label": "CREATE_DRAFT",
+      "method": "POST",
+      "releaseId": null,
+      "requestBytes": 729,
+      "requestSha256": "f2037756002b71f40f142e5723ec45ce9ea5b6ffe1f4b9017c7f5e588003156a",
+      "state": "RESPONSE_RECEIVED",
+      "responseStatus": 201
+    },
+    {
+      "label": "UPLOAD:RELEASE-NOTES-1.1.13-MAC-EN.md",
+      "method": "POST",
+      "releaseId": 467024919,
+      "requestBytes": 508,
+      "requestSha256": "5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+      "state": "DISPATCHING",
+      "responseStatus": 415
+    }
+  ],
+  "mutationRetries": 0,
+  "s3Writes": 0,
+  "windowsAssetWrites": 0,
+  "planSha256": "4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec",
+  "goSha256": "33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa",
+  "sourcePins": {
+    "electron": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+    "rrm": "9ccd2da35f91403cf07dbc595ef6fe8e1b88815c",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "updatesTagTargetCommit": "9a65a6a1803a7c24177ba44f90956356e0377cd5",
+  "workflowCommit": "a642c38c5ae63e65bbcbb4c048da0d60e2548348",
+  "existing113": [],
+  "createdReleaseId": 467024919,
+  "errorType": "Rejected",
+  "reason": "MUTATION_HTTP_415",
+  "failedPhase": "DRAFT_CREATED",
+  "uncertainMutation": true,
+  "recoveryReadOnly": {
+    "automaticMutationRetry": false,
+    "tagStatus": 404,
+    "matchingReleases": [],
+    "protected112Unchanged": true
+  }
+}

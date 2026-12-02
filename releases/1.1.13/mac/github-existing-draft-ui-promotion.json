@@ -1,0 +1,40 @@
+{
+  "releaseId": 467024919,
+  "tag": "v1.1.13",
+  "action": "Publish existing draft through authenticated ordinary GitHub UI exactly once",
+  "state": "PUBLISHED_STABLE_LATEST_OBSERVED_BY_UI_AND_API",
+  "atUtc": "2026-12-02T23:34:16.987269+00:00",
+  "authorization": "Direct user request publishMac1.1.13Git/S3 afterQA",
+  "formObserved": "edit_release_467024919;tagv1.1.13;target9a65a6a;Latestselected;Pre-releaseunselected;eightacceptedassets;notesunchanged",
+  "notesSha256": "5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+  "originalPlanSha256": "4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec",
+  "priorRecoveryReceiptSha256": "88833b3819759a748bb27c8b30b439acfb126e1f89afe148a0128a65fbc4fe19",
+  "acceptedAssetIds": [
+    824592243,
+    824592330,
+    824592385,
+    824592805,
+    824592866,
+    824593303,
+    824593394,
+    824593463
+  ],
+  "createDeleteUploadReplaceActionsAllowed": false,
+  "publishClickLimit": 1,
+  "automaticRetries": 0,
+  "reason": "ProviderdraftassetURLsareuntaggeduntilpublish;canonicalURLassertionstoppedautomatedworkflowbeforeanyPROMOTE,despiteall8authfullGETspassing. RootreviewedactualdraftandnormalUIpublishesexistingdraftwithoutchangingfiles.",
+  "publishClicks": 1,
+  "afterPublishedAtUtc": "2026-12-02T23:34:28Z",
+  "afterDraft": false,
+  "afterImmutable": false,
+  "afterAssetIds": [
+    824593463,
+    824592243,
+    824592330,
+    824592385,
+    824592805,
+    824592866,
+    824593303,
+    824593394
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "status": "PASS_FULL_PUBLIC_GITHUB_8_BODIES",
+  "atUtc": "2026-12-02T23:36:14.452617+00:00",
+  "releaseId": 467024919,
+  "draft": false,
+  "prerelease": false,
+  "immutable": false,
+  "preserved112": true,
+  "assetIdsRetained": true,
+  "downloads": [
+    {
+      "id": 824592243,
+      "name": "RELEASE-NOTES-1.1.13-MAC-EN.md",
+      "bytes": 508,
+      "sha256": "5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824592330,
+      "name": "RELEASE-SOURCES-1.1.13-MAC.json",
+      "bytes": 6741,
+      "sha256": "5c76c4f57a8007ddce59c5d0c8750c48b30e8ffd1a2fd40dc66c85171dbdb19e",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824592385,
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+      "bytes": 115388259,
+      "sha256": "b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824592805,
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+      "bytes": 121225,
+      "sha256": "97dce127a2ef7eeff8180554ef4f0ac2f4daa065f855fc5e27aa3ba30b49004b",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824592866,
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+      "bytes": 121800871,
+      "sha256": "913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824593303,
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+      "bytes": 128607,
+      "sha256": "395fd15ee0865c0949124ff5177fe9c8423ccd1951e1e9f145bbd9a74e47085f",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824593394,
+      "name": "SHA256SUMS-MAC.txt",
+      "bytes": 698,
+      "sha256": "a3f130c5cfa0b4e8605bad04e699de887afdbb8e8c3e7095e8b0e4d8f3829b58",
+      "httpStatus": 200,
+      "authenticated": false
+    },
+    {
+      "id": 824593463,
+      "name": "latest-mac.yml",
+      "bytes": 530,
+      "sha256": "ae76ac8efcae93a99487070a1a431276bff5e0eb3a06b788c5a26d4bfa12f0d4",
+      "httpStatus": 200,
+      "authenticated": false
+    }
+  ],
+  "feedAndSourceAndChecksumsValid": true,
+  "releaseBodyOnlyCRLFNormalized": true,
+  "actualReleaseBodySha256": "113b018480d4bd37778aeac258c7305b18ab25cde5b90e0e4df8a2fd8c66657a",
+  "frozenNotesSha256": "5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+  "credentialUsed": false,
+  "mutations": 0,
+  "limits": [
+    "GitHub DMGs are byte-identical to accepted signed/notarized S3 bodies; no duplicate app launch or profile access."
+  ]
+}

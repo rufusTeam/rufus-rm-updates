@@ -1,0 +1,10 @@
+{
+  "originalInputsUnchanged": true,
+  "recoveryScriptSha256": "73180c76c72a5811440a4853e36bfdd2e924dabedb308fc717bf3024e27a0cc7",
+  "recoveryTestsSha256": "2170e63cb27c5f92d3d0981bee787123b635f0e5d23e3644a1916cda84a64851",
+  "review": "Independent reviewer foundno P0-P2 after exacttransportallowlistfix;15new+22originaltestsPASS;RootactualGOinputsPASS0HTTP",
+  "recoveryGoSha256": "b37b8ef33cc207046cc90a4bed7e8ce8ba3d0b3bbf314cf4792938824532d23c",
+  "draftId": 467024919,
+  "oneDraftOnly": true,
+  "noAutomaticMutationRetries": true
+}
