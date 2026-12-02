@@ -1,0 +1,62 @@
+name: Reviewed RRM 1.1.13 Mac-only publication
+on:
+  push:
+    branches:
+      - codex/rrm1113-mac-publisher-20261202
+    paths:
+      - releases/1.1.13/mac/publication-go.json
+permissions:
+  contents: read
+concurrency:
+  group: rrm-production-release-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    # Root removes only the initial false after QA, freezes inputs and pins all five hashes.
+    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1113-mac-publisher-20261202' && github.event_name == 'push' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      RRM_PUBLICATION_PLAN_SHA256: 4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec
+      RRM_PUBLICATION_GO_SHA256: 33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa
+      RRM_PUBLISHER_SHA256: 79fc7f27729f014b5e8988e66ee494339ffa495db71cbb013fca530bfdf28870
+      RRM_TESTS_SHA256: a2714d099d57969031077d76d2870cf7c23b7be2522e6dd59240119a4e49c29b
+      RRM_PLAN_BUILDER_SHA256: c590197eae9ce2580ea6751eeaf1ab6c551a5f2de6fe0ae518d05d5927cceb24
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify the five frozen input hashes
+        run: |
+          printf '%s  %s\n' \
+            "$RRM_PUBLICATION_PLAN_SHA256" releases/1.1.13/mac/publication-plan.json \
+            "$RRM_PUBLICATION_GO_SHA256" releases/1.1.13/mac/publication-go.json \
+            "$RRM_PUBLISHER_SHA256" releases/1.1.13/mac/publish_mac.py \
+            "$RRM_TESTS_SHA256" releases/1.1.13/mac/test_publication.py \
+            "$RRM_PLAN_BUILDER_SHA256" releases/1.1.13/mac/build_plan.py | sha256sum --check --strict
+      - name: Run fake-HTTP publication guards without network or credentials
+        run: python3 -B releases/1.1.13/mac/test_publication.py
+      - name: Create one draft, verify eight Mac assets and promote once
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B releases/1.1.13/mac/publish_mac.py
+      - name: Retain a failure receipt even if an earlier input gate stopped execution
+        if: ${{ always() }}
+        run: |
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('releases/1.1.13/mac/publication-receipt.json')
+          if not p.exists():
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps({'status':'WORKFLOW_STOPPED_BEFORE_PUBLISHER_RECEIPT','mutationRetryAuthorized':False})+'\n')
+          PY
+      - name: Retain the publication ledger and asset IDs on success or failure
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rrm1113-mac-publication-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: releases/1.1.13/mac/publication-receipt.json
+          retention-days: 30
+          if-no-files-found: error

@@ -1,0 +1,15 @@
+{
+  "rootGoAfterQa": true,
+  "planSha256": "4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec",
+  "sourcePins": {
+    "electron": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+    "rrm": "9ccd2da35f91403cf07dbc595ef6fe8e1b88815c",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "acceptanceSha256": "2af64cdb24b3420b85bf36a971a04e014b916189063d0d30933300d189b55c95",
+  "codeSha256": {
+    "publish_mac.py": "79fc7f27729f014b5e8988e66ee494339ffa495db71cbb013fca530bfdf28870",
+    "test_publication.py": "a2714d099d57969031077d76d2870cf7c23b7be2522e6dd59240119a4e49c29b",
+    "build_plan.py": "c590197eae9ce2580ea6751eeaf1ab6c551a5f2de6fe0ae518d05d5927cceb24"
+  }
+}

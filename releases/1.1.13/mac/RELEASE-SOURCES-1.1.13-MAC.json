@@ -1,0 +1,172 @@
+{
+  "schema": "rrm-mac-release-sources-v1",
+  "version": "1.1.13",
+  "environment": "production",
+  "generatedAtUtc": "2026-12-02T23:04:08.311Z",
+  "buildSources": {
+    "electron": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+    "rrm": "9ccd2da35f91403cf07dbc595ef6fe8e1b88815c",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "macQaAccepted": true,
+  "packageChecks": [
+    {
+      "architecture": "arm64",
+      "sourceCommit": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+      "environment": "production",
+      "version": "1.1.13",
+      "signedNotarizedStapledGatekeeper": true,
+      "completeBackendStartup": true,
+      "nativePendingBodyReopenWithoutNetwork": true,
+      "dmgContentMatchesSignedApp": true,
+      "signedRegressionCounts": {
+        "tests": 90,
+        "pass": 90,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "packagedCreationCasesPassed": 6,
+      "packagedPhoneWriteCasesPassed": 9,
+      "packagedPhonePersistenceCasesPassed": 1,
+      "runtime": {
+        "electron": "25.9.8",
+        "node": "18.15.0",
+        "abi": "116",
+        "platform": "darwin",
+        "arch": "arm64",
+        "sqlite": true,
+        "powersync": "0.4.10/6c6f38a6"
+      },
+      "signedAppTree": {
+        "filesAndSymlinks": 5259,
+        "sha256": "65a0334445ac2649c5e015a8f2ce7c65b19074f22e341be5dee5a7678de2fa8d"
+      },
+      "executionScope": "Native ARM64 headless runtime; no GUI QA",
+      "qaEvidence": {
+        "structural": {
+          "receiptName": "production-arm64-full-verification.json",
+          "sha256": "3be13092a71a58eb0957cdf6c6ebc524015e4d4cc2ccebcc2d20b1d9d627170d"
+        },
+        "native90": {
+          "receiptName": "production-arm64-signed-regressions.json",
+          "sha256": "7e0e6a9c0e4eb2e673674a6eb6e9922467c67f6a7d5268ec0a1a45c677b53c73"
+        },
+        "dmgContent": {
+          "receiptName": "production-arm64-dmg-content.json",
+          "sha256": "c8d3e0252ce3af5771e42046fa07253f6b66e247504767a64e7844db2e9314e6"
+        }
+      }
+    },
+    {
+      "architecture": "x64",
+      "sourceCommit": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+      "environment": "production",
+      "version": "1.1.13",
+      "signedNotarizedStapledGatekeeper": true,
+      "completeBackendStartup": true,
+      "nativePendingBodyReopenWithoutNetwork": true,
+      "dmgContentMatchesSignedApp": true,
+      "signedRegressionCounts": {
+        "tests": 90,
+        "pass": 90,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "packagedCreationCasesPassed": 6,
+      "packagedPhoneWriteCasesPassed": 9,
+      "packagedPhonePersistenceCasesPassed": 1,
+      "runtime": {
+        "electron": "25.9.8",
+        "node": "18.15.0",
+        "abi": "116",
+        "platform": "darwin",
+        "arch": "x64",
+        "sqlite": true,
+        "powersync": "0.4.10/6c6f38a6"
+      },
+      "signedAppTree": {
+        "filesAndSymlinks": 5260,
+        "sha256": "c8cb4cd9b44dfeaf51c4ba1388c554578bb161afc99ed10ceb1036ada4aa04e0"
+      },
+      "executionScope": "Rosetta x64; no physical Intel or GUI QA",
+      "qaEvidence": {
+        "structural": {
+          "receiptName": "production-x64-full-verification.json",
+          "sha256": "bb0ca86c9fa039ee494490d7bce137dd02b66044e5f927a7216a24fb1f23b294"
+        },
+        "native90": {
+          "receiptName": "production-x64-signed-regressions.json",
+          "sha256": "f87c6091053feb5229a14721bb7a3132af9e374817c682df527f12278ff449d0"
+        },
+        "dmgContent": {
+          "receiptName": "production-x64-dmg-content.json",
+          "sha256": "455ad2958e9e950cffa87786d290ae699cae2972bd9493832c2f6c11e790569b"
+        }
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+      "bytes": 115388259,
+      "sha256": "b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+      "bytes": 121225,
+      "sha256": "97dce127a2ef7eeff8180554ef4f0ac2f4daa065f855fc5e27aa3ba30b49004b"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+      "bytes": 121800871,
+      "sha256": "913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+      "bytes": 128607,
+      "sha256": "395fd15ee0865c0949124ff5177fe9c8423ccd1951e1e9f145bbd9a74e47085f"
+    }
+  ],
+  "sharedPackageTrees": {
+    "rrm-passings-core": "a6bf884209e6adc55116e909caa7275b21706063",
+    "rrm-rankings-core": "fd2e86a5c7b3538e35d7f074007351bb6250c4f2",
+    "rufus-constants": "fbe413e34f181302ba20b1c93a7fd38464f8f4a4",
+    "rufus-entitlements": "7138d45b39a2a4227eba51a05e53b38c41181ea5"
+  },
+  "cloudBackendReference": {
+    "sourceCommit": "704de539053d43a584ac5de4663aff4237ce749c",
+    "sourcePinDoesNotAttestEffectiveDeployment": true,
+    "effectiveDeploymentEvidenceOwner": "release coordinator",
+    "effectiveDeployment": {
+      "scope": "ParticipantResolver app.js code-only invalid phone error mapping",
+      "CodeSha256": "kQ4yi5k/V05iu1wy1LKIoPjhPcadxcSSp/tb2CSTbsA=",
+      "RevisionId": "8dc08510-679f-4d5a-980b-fb4269c00a78",
+      "configurationPreserved": true
+    }
+  },
+  "installedMacQaEvidenceOwner": "Release coordinator: production ARM64 upgrade and UI acceptance completed.",
+  "limitations": [
+    "ARM64 and x64 package checks use frozen synthetic data with no installed user profile.",
+    "x64 checks ran through Rosetta on Apple silicon; no physical Intel or Intel GUI acceptance is claimed.",
+    "The 90-case sets overlap other release gates and do not establish a complete-repository test/lint pass.",
+    "Synthetic pending-body reopen made zero ACK/network calls; no customer queue recovery or ordinary HTTP ACK is claimed.",
+    "No fresh production race data, results/progress publication, reset, grant, Race Cam capture, human Google login/logout or complete online updater installation is established by these package checks.",
+    "A cloud source pin is not evidence that a SAM parent, Journey or MCP deployment was performed."
+  ],
+  "installedMacQa": {
+    "sourceCommit": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+    "fromVersion": "1.1.12",
+    "profileFilesByteIdenticalBeforeFirstLaunch": 12376,
+    "sessionPlanEventsRetained": true,
+    "wavedGroupsAndClassicalOverrideVisible": true,
+    "invalidPhoneBlockedWithoutSave": true,
+    "pauseAndLivePersistAcrossNormalReopen": true,
+    "noProductionRaceDataOrPublicationsCreated": true,
+    "receiptName": "production-mac-installed-ui-qa.json",
+    "receiptSha256": "910e97a478834394a0175945558db41b089e1deb185524e4efaaa457ba6d788b"
+  }
+}
