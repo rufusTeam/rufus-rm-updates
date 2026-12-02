@@ -1,0 +1,70 @@
+name: Reviewed recovery of existing RRM 1.1.13 Mac draft
+on:
+  push:
+    branches:
+      - codex/rrm1113-mac-publisher-20261202
+    paths:
+      - releases/1.1.13/mac/recovery-go.json
+permissions:
+  contents: read
+concurrency:
+  group: rrm-production-release-publication
+  cancel-in-progress: false
+jobs:
+  recover:
+    # Inactive until Root reviews the empty-draft recovery and pins four new hashes.
+    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1113-mac-publisher-20261202' && github.event_name == 'push' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      RRM_PUBLICATION_PLAN_SHA256: 4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec
+      RRM_PUBLICATION_GO_SHA256: 33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa
+      RRM_PUBLISHER_SHA256: 79fc7f27729f014b5e8988e66ee494339ffa495db71cbb013fca530bfdf28870
+      RRM_TESTS_SHA256: a2714d099d57969031077d76d2870cf7c23b7be2522e6dd59240119a4e49c29b
+      RRM_PLAN_BUILDER_SHA256: c590197eae9ce2580ea6751eeaf1ab6c551a5f2de6fe0ae518d05d5927cceb24
+      RRM_RECOVERY_GO_SHA256: b37b8ef33cc207046cc90a4bed7e8ce8ba3d0b3bbf314cf4792938824532d23c
+      RRM_FAILED_RECEIPT_SHA256: de1e2de74bc19e5e1de3e37fda54f69b2f3e9d2fa9426dba09d142688f9eeb64
+      RRM_RECOVERY_SCRIPT_SHA256: 73180c76c72a5811440a4853e36bfdd2e924dabedb308fc717bf3024e27a0cc7
+      RRM_RECOVERY_TESTS_SHA256: 2170e63cb27c5f92d3d0981bee787123b635f0e5d23e3644a1916cda84a64851
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify original immutable inputs and separately reviewed recovery inputs
+        run: |
+          printf '%s  %s\n' \
+            "$RRM_PUBLICATION_PLAN_SHA256" releases/1.1.13/mac/publication-plan.json \
+            "$RRM_PUBLICATION_GO_SHA256" releases/1.1.13/mac/publication-go.json \
+            "$RRM_PUBLISHER_SHA256" releases/1.1.13/mac/publish_mac.py \
+            "$RRM_TESTS_SHA256" releases/1.1.13/mac/test_publication.py \
+            "$RRM_PLAN_BUILDER_SHA256" releases/1.1.13/mac/build_plan.py \
+            "$RRM_RECOVERY_GO_SHA256" releases/1.1.13/mac/recovery-go.json \
+            "$RRM_FAILED_RECEIPT_SHA256" releases/1.1.13/mac/failed-publication-receipt.json \
+            "$RRM_RECOVERY_SCRIPT_SHA256" releases/1.1.13/mac/recover_draft.py \
+            "$RRM_RECOVERY_TESTS_SHA256" releases/1.1.13/mac/test_recover_draft.py | sha256sum --check --strict
+      - name: Test recovery and real HTTP Request header boundaries using fake responses
+        run: python3 -B releases/1.1.13/mac/test_recover_draft.py
+      - name: Recover only pinned empty draft, verify eight assets and promote once
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 -B releases/1.1.13/mac/recover_draft.py
+      - name: Retain a receipt even if an earlier gate stopped execution
+        if: ${{ always() }}
+        run: |
+          python3 - <<'PY'
+          import json,pathlib
+          p=pathlib.Path('releases/1.1.13/mac/recovery-receipt.json')
+          if not p.exists():
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_text(json.dumps({'status':'WORKFLOW_STOPPED_BEFORE_RECOVERY_RECEIPT','mutationRetryAuthorized':False})+'\n')
+          PY
+      - name: Retain recovery ledger and asset IDs on success or failure
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rrm1113-mac-recovery-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: releases/1.1.13/mac/recovery-receipt.json
+          retention-days: 30
+          if-no-files-found: error

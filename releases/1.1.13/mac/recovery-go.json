@@ -1,0 +1,29 @@
+{
+  "schema": "rrm1113-existing-empty-draft-recovery-v1",
+  "rootGoAfterQa": true,
+  "operation": "recoverEmptyExistingDraftWithoutRecreate",
+  "draftId": 467024919,
+  "originalPlanSha256": "4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec",
+  "originalGoSha256": "33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa",
+  "failedAttemptReceiptSha256": "de1e2de74bc19e5e1de3e37fda54f69b2f3e9d2fa9426dba09d142688f9eeb64",
+  "sourcePins": {
+    "electron": "9a9714a5cdc1205284cf89d21d300a4d9756076a",
+    "rrm": "9ccd2da35f91403cf07dbc595ef6fe8e1b88815c",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "recoveryCodeSha256": {
+    "recover_draft.py": "73180c76c72a5811440a4853e36bfdd2e924dabedb308fc717bf3024e27a0cc7",
+    "test_recover_draft.py": "2170e63cb27c5f92d3d0981bee787123b635f0e5d23e3644a1916cda84a64851"
+  },
+  "expectedEmptyDraft": {
+    "id": 467024919,
+    "tag_name": "v1.1.13",
+    "name": "RUFUS Race Manager 1.1.13",
+    "bodySha256": "5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+    "target_commitish": "9a65a6a1803a7c24177ba44f90956356e0377cd5",
+    "draft": true,
+    "prerelease": false,
+    "immutable": false,
+    "assets": []
+  }
+}
