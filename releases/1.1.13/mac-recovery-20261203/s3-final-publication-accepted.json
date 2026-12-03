@@ -1,0 +1,150 @@
+{
+  "status": "PASS_CORRECTED_MAC_113_PUBLISHED_AND_PUBLIC_DOWNLOADS_VERIFIED",
+  "version": "1.1.13",
+  "sourcePins": {
+    "electron": "5123fa10bc260132752f1b28a1603904ab61f1e7",
+    "rrm": "2d36c7a843177a9dfeb185715ae4d792d07295a7",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "planSha256": "6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d",
+  "goSha256": "2992343ff94cb97950a33f98a291b2d5c41fd2224e08f78a634e1ab9c64d5993",
+  "aliases": [
+    {
+      "architecture": "arm64",
+      "key": "rufus-race-manager-latest-mac-arm64.dmg",
+      "url": "https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/rufus-race-manager-latest-mac-arm64.dmg",
+      "status": "PASS_ALIAS_FULL_GET_AND_PRESERVED_DESCRIPTOR",
+      "version": "1.1.13",
+      "bytes": 115378594,
+      "sha256": "e873b3076e4bb23c3856db38ad595093ff89be774d3df2c368812f027b447ef0",
+      "etag": "\"ee8008acc60b8930b56c1d025a3b52a6\"",
+      "savedBodyReopenedAndRehashed": true,
+      "copyRequests": 1,
+      "bothConditionsUsed": true,
+      "copyScriptSha256": "ed69b8870e566d9dfd167607cb636006c9a1fb4bde9a2bc16a0f07b7ca3c5578",
+      "coreReceiptSha256": "c5f6c9e4362107aaa41247fc52e3961e60bf0da7376ad0491424a7d255c7ddfb",
+      "downloadReceiptSha256": "9533429b6b661639bb2c3866054232fc19ac8246a7e06091d62392de4a725773",
+      "windowsUnchangedBeforeAndAfter": true
+    },
+    {
+      "architecture": "x64",
+      "key": "rufus-race-manager-latest-mac-x64.dmg",
+      "url": "https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/rufus-race-manager-latest-mac-x64.dmg",
+      "status": "PASS_ALIAS_FULL_GET_AND_PRESERVED_DESCRIPTOR",
+      "version": "1.1.13",
+      "bytes": 121789369,
+      "sha256": "9026455d9848966079861df2042bb56075d3dfa016fa615aa418258ac66f89c0",
+      "etag": "\"2d56d39a3a7be9555858eb7ebca8b06c\"",
+      "savedBodyReopenedAndRehashed": true,
+      "copyRequests": 1,
+      "bothConditionsUsed": true,
+      "copyScriptSha256": "cfb9fde066ada93a971f66ae3471c34bb38434f260fb028efbeb00f80796d968",
+      "coreReceiptSha256": "21bbd18e01c310c654d00f53269b3247dc47e2c621277418b105c160e0d320e4",
+      "downloadReceiptSha256": "3abd5eae57d022a8b646ff709f900e59470ba8f79ab7b672a60afac80d689409",
+      "windowsUnchangedBeforeAndAfter": true
+    }
+  ],
+  "aliasCopyRequests": 2,
+  "automaticMutationRetries": 0,
+  "controlPlaneApiCallsForAliasCopies": 34,
+  "windowsAliasUnchanged": true,
+  "sourceVersionedObjectsPreserved": true,
+  "fullSignatureVerificationOwner": "review_legacy_rc4",
+  "fullSignatureVerificationStatus": "PASS_BOTH_ARCHITECTURES",
+  "githubPublicationReceiptSha256": "9153078ad0ffa5402e1b75fae413b8d320e203f1fdb40643dec8c3c8da282fdd",
+  "bodyAndControlReceiptSha256": "abe937e4ad3defd01c0365cd40e69b6911c2073ee2270ffacd801a8c37f20306",
+  "signatureProofs": [
+    {
+      "architecture": "arm64",
+      "status": "PASS",
+      "receiptName": "s3-alias-arm64-signed-content-20261203T084216726145Z.json",
+      "sha256": "dfc853a9591680b132bdfa474c993e0617e20ccf9140eb2f4f448ca56bdd4ba2",
+      "signedNotarizedStapledGatekeeper": true,
+      "exactSignedAppTree": true,
+      "normalDetachSucceeded": true,
+      "downloadedBodyUnchanged": true,
+      "appLaunched": false,
+      "installedProfileOpened": false
+    },
+    {
+      "architecture": "x64",
+      "status": "PASS",
+      "receiptName": "s3-alias-x64-signed-content-20261203T084216205417Z.json",
+      "sha256": "f83d2efe3f2101561c52263142c9171df1165dac0fe442d66d40d4315d4a69de",
+      "signedNotarizedStapledGatekeeper": true,
+      "exactSignedAppTree": true,
+      "normalDetachSucceeded": true,
+      "downloadedBodyUnchanged": true,
+      "appLaunched": false,
+      "installedProfileOpened": false
+    }
+  ],
+  "githubReleaseId": 467024919,
+  "githubTag": "v1.1.13",
+  "githubStableLatest": true,
+  "githubPublishedAt": "2026-12-03T08:36:14Z",
+  "githubEightAssets": [
+    {
+      "id": 826297149,
+      "name": "RELEASE-NOTES-1.1.13-MAC-EN.md",
+      "bytes": 626,
+      "digest": "sha256:c7e2b41069e8558749f4064f184c4a788ff5c83253296fe7fca081f15bd3c6b9"
+    },
+    {
+      "id": 826297223,
+      "name": "RELEASE-SOURCES-1.1.13-MAC.json",
+      "bytes": 6415,
+      "digest": "sha256:9831db05b757850db618a70007680c2fe565937b3693ed5614d14343e52bc8e3"
+    },
+    {
+      "id": 826297323,
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+      "bytes": 115378594,
+      "digest": "sha256:e873b3076e4bb23c3856db38ad595093ff89be774d3df2c368812f027b447ef0"
+    },
+    {
+      "id": 826298081,
+      "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+      "bytes": 121703,
+      "digest": "sha256:2a3000fac7e7f84dc08d50947dc80c42efbd98c273ef1d4aa53159b6dd6712c6"
+    },
+    {
+      "id": 826298181,
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+      "bytes": 121789369,
+      "digest": "sha256:9026455d9848966079861df2042bb56075d3dfa016fa615aa418258ac66f89c0"
+    },
+    {
+      "id": 826298736,
+      "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+      "bytes": 128033,
+      "digest": "sha256:4c43689f5d6e941dac619fa9244e4b9ba115f375ed9fce67ee23fd459d53b072"
+    },
+    {
+      "id": 826298841,
+      "name": "SHA256SUMS-MAC.txt",
+      "bytes": 698,
+      "digest": "sha256:ffd2bb2fb718cf3f33bfba687f68c1244aa690f86e40880c4ec3ca57767ee799"
+    },
+    {
+      "id": 826298903,
+      "name": "latest-mac.yml",
+      "bytes": 530,
+      "digest": "sha256:b065956915f352f7cec4312993e2a4322dde9d9527e27d5f00b1c84def1b72be"
+    }
+  ],
+  "versionedEightFullGetReceiptSha256": "08fd480f9d7278902d0070d02b0b8d3917b9e23b07e9155f6d1d8f6e22682144",
+  "sameVersionInstallRequiresManualReinstall": true,
+  "scopeLimitations": [
+    "No Windows assets or aliases modified.",
+    "No backend-2, Journey, shared core or MCP deployments.",
+    "No customer queue drain or new HTTP ACK inferred.",
+    "Intel package checks used Rosetta, with no physical Intel GUI acceptance.",
+    "No fresh Google login/logout or online updater installation repeated."
+  ],
+  "notesTransportAttempts": 2,
+  "notesTransportHistory": [
+    "DNS ENOTFOUND before HTTP; failed ledger preserved",
+    "One separately Root-authorized transport recovery after HEAD404 and empty-prefix proof"
+  ]
+}

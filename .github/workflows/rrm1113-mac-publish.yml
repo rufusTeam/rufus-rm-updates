@@ -13,12 +13,12 @@ concurrency:
   cancel-in-progress: false
 jobs:
   continue-hidden:
-    # Root recovery GO: exact hidden-draft state and continuation code reviewed; dispatch once.
-    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1113-mac-replace-20261203' && github.event_name == 'workflow_dispatch' && github.run_attempt == '1' && github.sha == inputs.expected_workflow_commit }}
+    # Archived after accepted continuation and public Mac verification; do not rerun.
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
-      contents: write
+      contents: read
     env:
       RRM_EXPECTED_WORKFLOW_SHA: ${{ inputs.expected_workflow_commit }}
       RRM_ORIGINAL_PLAN_SHA256: 6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d
