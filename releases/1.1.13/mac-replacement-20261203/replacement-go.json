@@ -1,0 +1,15 @@
+{
+  "schema": "rrm113-mac-replacement-go-v1",
+  "rootGoAfterQa": true,
+  "planSha256": "6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d",
+  "sourcePins": {
+    "electron": "5123fa10bc260132752f1b28a1603904ab61f1e7",
+    "rrm": "2d36c7a843177a9dfeb185715ae4d792d07295a7",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "codeSha256": {
+    "mac_contract.py": "2691f150e70fae35131ced8b657197f565cb4eca9d9f8d29c42f3632cc5803af",
+    "replace_mac.py": "e677b7a208c4bbaf593aa257570b3ad964774f0a10def4ebf452d30e51f6b2a4",
+    "test_replace_mac.py": "1fd359ae5b5d223cba5e9a54eee2871863e73d4baee5703ff51dcc82d745cd2d"
+  }
+}

@@ -1,25 +1,31 @@
-name: Reviewed RRM 1.1.13 Mac-only publication
+name: Reviewed RRM 1.1.13 existing Mac release replacement
 on:
   workflow_dispatch:
+    inputs:
+      expected_workflow_commit:
+        description: Exact reviewed workflow commit SHA
+        required: true
+        type: string
 permissions:
   contents: read
 concurrency:
   group: rrm-production-release-publication
   cancel-in-progress: false
 jobs:
-  publish:
-    # Root removes only the initial false after QA, freezes inputs and pins all five hashes.
-    if: ${{ false }}
+  replace:
+    # Root GO: frozen final QA/inputs reviewed; dispatch once with this exact commit.
+    if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1113-mac-replace-20261203' && github.event_name == 'workflow_dispatch' && github.run_attempt == '1' && github.sha == inputs.expected_workflow_commit }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
-      contents: read
+      contents: write
     env:
-      RRM_PUBLICATION_PLAN_SHA256: 4fcc14c838861f7bbd02123f299c4415aca1aed0639306cd5dd9c465ce2e32ec
-      RRM_PUBLICATION_GO_SHA256: 33d4c4b466adafa5556fbc4013e9896b10a7ac1d0db0b948d928346e68e19afa
-      RRM_PUBLISHER_SHA256: 79fc7f27729f014b5e8988e66ee494339ffa495db71cbb013fca530bfdf28870
-      RRM_TESTS_SHA256: a2714d099d57969031077d76d2870cf7c23b7be2522e6dd59240119a4e49c29b
-      RRM_PLAN_BUILDER_SHA256: c590197eae9ce2580ea6751eeaf1ab6c551a5f2de6fe0ae518d05d5927cceb24
+      RRM_EXPECTED_WORKFLOW_SHA: ${{ inputs.expected_workflow_commit }}
+      RRM_REPLACE_PLAN_SHA256: 6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d
+      RRM_REPLACE_GO_SHA256: 2992343ff94cb97950a33f98a291b2d5c41fd2224e08f78a634e1ab9c64d5993
+      RRM_REPLACE_CONTRACT_SHA256: 2691f150e70fae35131ced8b657197f565cb4eca9d9f8d29c42f3632cc5803af
+      RRM_REPLACE_SCRIPT_SHA256: e677b7a208c4bbaf593aa257570b3ad964774f0a10def4ebf452d30e51f6b2a4
+      RRM_REPLACE_TESTS_SHA256: 1fd359ae5b5d223cba5e9a54eee2871863e73d4baee5703ff51dcc82d745cd2d
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -27,32 +33,32 @@ jobs:
       - name: Verify the five frozen input hashes
         run: |
           printf '%s  %s\n' \
-            "$RRM_PUBLICATION_PLAN_SHA256" releases/1.1.13/mac/publication-plan.json \
-            "$RRM_PUBLICATION_GO_SHA256" releases/1.1.13/mac/publication-go.json \
-            "$RRM_PUBLISHER_SHA256" releases/1.1.13/mac/publish_mac.py \
-            "$RRM_TESTS_SHA256" releases/1.1.13/mac/test_publication.py \
-            "$RRM_PLAN_BUILDER_SHA256" releases/1.1.13/mac/build_plan.py | sha256sum --check --strict
-      - name: Run fake-HTTP publication guards without network or credentials
-        run: python3 -B releases/1.1.13/mac/test_publication.py
-      - name: Create one draft, verify eight Mac assets and promote once
+            "$RRM_REPLACE_PLAN_SHA256" releases/1.1.13/mac-replacement-20261203/replacement-plan.json \
+            "$RRM_REPLACE_GO_SHA256" releases/1.1.13/mac-replacement-20261203/replacement-go.json \
+            "$RRM_REPLACE_CONTRACT_SHA256" releases/1.1.13/mac-replacement-20261203/mac_contract.py \
+            "$RRM_REPLACE_SCRIPT_SHA256" releases/1.1.13/mac-replacement-20261203/replace_mac.py \
+            "$RRM_REPLACE_TESTS_SHA256" releases/1.1.13/mac-replacement-20261203/test_replace_mac.py | sha256sum --check --strict
+      - name: Run fake HTTP guards without network or credentials
+        run: python3 -B releases/1.1.13/mac-replacement-20261203/test_replace_mac.py
+      - name: Replace only the eight Mac assets in the existing release
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 -B releases/1.1.13/mac/publish_mac.py
-      - name: Retain a failure receipt even if an earlier input gate stopped execution
+        run: python3 -B releases/1.1.13/mac-replacement-20261203/replace_mac.py --execute-reviewed
+      - name: Retain a stopped receipt if execution never reached the publisher
         if: ${{ always() }}
         run: |
           python3 - <<'PY'
           import json,pathlib
-          p=pathlib.Path('releases/1.1.13/mac/publication-receipt.json')
+          p=pathlib.Path('releases/1.1.13/mac-replacement-20261203/replacement-receipt.json')
           if not p.exists():
               p.parent.mkdir(parents=True,exist_ok=True)
-              p.write_text(json.dumps({'status':'WORKFLOW_STOPPED_BEFORE_PUBLISHER_RECEIPT','mutationRetryAuthorized':False})+'\n')
+              p.write_text(json.dumps({'status':'WORKFLOW_STOPPED_BEFORE_REPLACEMENT_RECEIPT','mutationRetryAuthorized':False})+'\n')
           PY
-      - name: Retain the publication ledger and asset IDs on success or failure
+      - name: Retain the replacement ledger on success or failure
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: rrm1113-mac-publication-receipt-${{ github.run_id }}-${{ github.run_attempt }}
-          path: releases/1.1.13/mac/publication-receipt.json
+          name: rrm1113-mac-replacement-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: releases/1.1.13/mac-replacement-20261203/replacement-receipt.json
           retention-days: 30
           if-no-files-found: error
