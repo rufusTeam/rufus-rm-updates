@@ -1,9 +1,9 @@
-name: Reviewed RRM 1.1.13 existing Mac release replacement
+name: Reviewed RRM 1.1.13 exact hidden-draft continuation
 on:
   workflow_dispatch:
     inputs:
       expected_workflow_commit:
-        description: Exact reviewed workflow commit SHA
+        description: Exact reviewed continuation workflow commit SHA
         required: true
         type: string
 permissions:
@@ -12,8 +12,8 @@ concurrency:
   group: rrm-production-release-publication
   cancel-in-progress: false
 jobs:
-  replace:
-    # Root GO: frozen final QA/inputs reviewed; dispatch once with this exact commit.
+  continue-hidden:
+    # Root recovery GO: exact hidden-draft state and continuation code reviewed; dispatch once.
     if: ${{ github.repository == 'rufusTeam/rufus-rm-updates' && github.ref == 'refs/heads/codex/rrm1113-mac-replace-20261203' && github.event_name == 'workflow_dispatch' && github.run_attempt == '1' && github.sha == inputs.expected_workflow_commit }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -21,44 +21,54 @@ jobs:
       contents: write
     env:
       RRM_EXPECTED_WORKFLOW_SHA: ${{ inputs.expected_workflow_commit }}
-      RRM_REPLACE_PLAN_SHA256: 6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d
-      RRM_REPLACE_GO_SHA256: 2992343ff94cb97950a33f98a291b2d5c41fd2224e08f78a634e1ab9c64d5993
-      RRM_REPLACE_CONTRACT_SHA256: 2691f150e70fae35131ced8b657197f565cb4eca9d9f8d29c42f3632cc5803af
-      RRM_REPLACE_SCRIPT_SHA256: e677b7a208c4bbaf593aa257570b3ad964774f0a10def4ebf452d30e51f6b2a4
-      RRM_REPLACE_TESTS_SHA256: 1fd359ae5b5d223cba5e9a54eee2871863e73d4baee5703ff51dcc82d745cd2d
+      RRM_ORIGINAL_PLAN_SHA256: 6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d
+      RRM_ORIGINAL_GO_SHA256: 2992343ff94cb97950a33f98a291b2d5c41fd2224e08f78a634e1ab9c64d5993
+      RRM_ORIGINAL_CONTRACT_SHA256: 2691f150e70fae35131ced8b657197f565cb4eca9d9f8d29c42f3632cc5803af
+      RRM_ORIGINAL_SCRIPT_SHA256: e677b7a208c4bbaf593aa257570b3ad964774f0a10def4ebf452d30e51f6b2a4
+      RRM_ORIGINAL_TESTS_SHA256: 1fd359ae5b5d223cba5e9a54eee2871863e73d4baee5703ff51dcc82d745cd2d
+      RRM_FAILED_LEDGER_SHA256: 09f0859eef4fa7d24b79f724a0aec77886e7f78e0440b5c1251317945e80ace8
+      RRM_CONTINUATION_GO_SHA256: 505b0225cd782482b5d6b1175846cae0ccd4cc0f57aa543f9f556574ec606bc5
+      RRM_CONTINUATION_SCRIPT_SHA256: b9b459e7c262956c2b7d7db30caeff0dbde4fb9025ae2161e19c628fe7a5644e
+      RRM_CONTINUATION_TESTS_SHA256: 5ea0264b78f34f88776d5be2c3f7ee28cdea3cab8e260003881705b3c6fd9c24
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Verify the five frozen input hashes
+      - name: Verify unchanged original inputs and exact new continuation pins
         run: |
           printf '%s  %s\n' \
-            "$RRM_REPLACE_PLAN_SHA256" releases/1.1.13/mac-replacement-20261203/replacement-plan.json \
-            "$RRM_REPLACE_GO_SHA256" releases/1.1.13/mac-replacement-20261203/replacement-go.json \
-            "$RRM_REPLACE_CONTRACT_SHA256" releases/1.1.13/mac-replacement-20261203/mac_contract.py \
-            "$RRM_REPLACE_SCRIPT_SHA256" releases/1.1.13/mac-replacement-20261203/replace_mac.py \
-            "$RRM_REPLACE_TESTS_SHA256" releases/1.1.13/mac-replacement-20261203/test_replace_mac.py | sha256sum --check --strict
-      - name: Run fake HTTP guards without network or credentials
-        run: python3 -B releases/1.1.13/mac-replacement-20261203/test_replace_mac.py
-      - name: Replace only the eight Mac assets in the existing release
+            "$RRM_ORIGINAL_PLAN_SHA256" releases/1.1.13/mac-replacement-20261203/replacement-plan.json \
+            "$RRM_ORIGINAL_GO_SHA256" releases/1.1.13/mac-replacement-20261203/replacement-go.json \
+            "$RRM_ORIGINAL_CONTRACT_SHA256" releases/1.1.13/mac-replacement-20261203/mac_contract.py \
+            "$RRM_ORIGINAL_SCRIPT_SHA256" releases/1.1.13/mac-replacement-20261203/replace_mac.py \
+            "$RRM_ORIGINAL_TESTS_SHA256" releases/1.1.13/mac-replacement-20261203/test_replace_mac.py \
+            "$RRM_FAILED_LEDGER_SHA256" releases/1.1.13/mac-recovery-20261203/failed-ledger.json \
+            "$RRM_CONTINUATION_GO_SHA256" releases/1.1.13/mac-recovery-20261203/continuation-go.json \
+            "$RRM_CONTINUATION_SCRIPT_SHA256" releases/1.1.13/mac-recovery-20261203/continue_hidden.py \
+            "$RRM_CONTINUATION_TESTS_SHA256" releases/1.1.13/mac-recovery-20261203/test_continue_hidden.py | sha256sum --check --strict
+      - name: Run original and continuation guards without network or credentials
+        run: |
+          python3 -B releases/1.1.13/mac-replacement-20261203/test_replace_mac.py
+          python3 -B releases/1.1.13/mac-recovery-20261203/test_continue_hidden.py
+      - name: Continue the exact existing draft without another HIDE
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 -B releases/1.1.13/mac-replacement-20261203/replace_mac.py --execute-reviewed
-      - name: Retain a stopped receipt if execution never reached the publisher
+        run: python3 -B releases/1.1.13/mac-recovery-20261203/continue_hidden.py --execute-reviewed-continuation
+      - name: Retain a stopped receipt if execution never reached the continuation
         if: ${{ always() }}
         run: |
           python3 - <<'PY'
           import json,pathlib
-          p=pathlib.Path('releases/1.1.13/mac-replacement-20261203/replacement-receipt.json')
+          p=pathlib.Path('releases/1.1.13/mac-recovery-20261203/continuation-receipt.json')
           if not p.exists():
               p.parent.mkdir(parents=True,exist_ok=True)
-              p.write_text(json.dumps({'status':'WORKFLOW_STOPPED_BEFORE_REPLACEMENT_RECEIPT','mutationRetryAuthorized':False})+'\n')
+              p.write_text(json.dumps({'status':'WORKFLOW_STOPPED_BEFORE_CONTINUATION_RECEIPT','mutationRetryAuthorized':False})+'\n')
           PY
-      - name: Retain the replacement ledger on success or failure
+      - name: Retain the continuation ledger on success or failure
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: rrm1113-mac-replacement-receipt-${{ github.run_id }}-${{ github.run_attempt }}
-          path: releases/1.1.13/mac-replacement-20261203/replacement-receipt.json
+          name: rrm1113-mac-continuation-receipt-${{ github.run_id }}-${{ github.run_attempt }}
+          path: releases/1.1.13/mac-recovery-20261203/continuation-receipt.json
           retention-days: 30
           if-no-files-found: error

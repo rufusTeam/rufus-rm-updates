@@ -1,0 +1,118 @@
+{
+  "schema": "rrm113-hidden-draft-continuation-go-v1",
+  "rootRecoveryGo": true,
+  "failedRunId": 47066192735,
+  "originalPlanSha256": "6fde1a56288547f10a53768e8b2850ae01d37d669dfe9432d21093eb4e17439d",
+  "originalGoSha256": "2992343ff94cb97950a33f98a291b2d5c41fd2224e08f78a634e1ab9c64d5993",
+  "failedLedgerSha256": "09f0859eef4fa7d24b79f724a0aec77886e7f78e0440b5c1251317945e80ace8",
+  "sourcePins": {
+    "electron": "5123fa10bc260132752f1b28a1603904ab61f1e7",
+    "rrm": "2d36c7a843177a9dfeb185715ae4d792d07295a7",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "draftAssetPrefix": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/",
+  "expectedHiddenSnapshot": {
+    "id": 467024919,
+    "name": "RUFUS Race Manager 1.1.13",
+    "draft": true,
+    "prerelease": false,
+    "immutable": false,
+    "target_commitish": "9a65a6a1803a7c24177ba44f90956356e0377cd5",
+    "published_at": "2026-12-02T23:34:28Z",
+    "body": "# RUFUS Race Manager 1.1.13\r\n\r\n- Choose a participant-specific ranking segment in CLASSICAL races, including gun time for elite athletes within the overall classification.\r\n- Manage Wave starts in CLASSICAL and Time Trial races, with Wave groups and individual start times.\r\n- Clear international phone validation and accurate save status across participant editors, including when switching tabs.\r\n\r\nAvailable for the web app and macOS Apple silicon and Intel. The Windows installer will follow after Windows QA.\r\n",
+    "tag": "v1.1.13",
+    "assets": [
+      {
+        "id": 824592243,
+        "name": "RELEASE-NOTES-1.1.13-MAC-EN.md",
+        "bytes": 508,
+        "digest": "sha256:5aead49315254708f878462fbcda01e696cf94fa17524b3b02ac2ffd38dc2ef9",
+        "state": "uploaded",
+        "content_type": "text/plain; charset=utf-8",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/RELEASE-NOTES-1.1.13-MAC-EN.md"
+      },
+      {
+        "id": 824592330,
+        "name": "RELEASE-SOURCES-1.1.13-MAC.json",
+        "bytes": 6741,
+        "digest": "sha256:5c76c4f57a8007ddce59c5d0c8750c48b30e8ffd1a2fd40dc66c85171dbdb19e",
+        "state": "uploaded",
+        "content_type": "application/json",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/RELEASE-SOURCES-1.1.13-MAC.json"
+      },
+      {
+        "id": 824592385,
+        "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+        "bytes": 115388259,
+        "digest": "sha256:b07eb9a998f146fedac00669965fbd741a821817910de6de6e96c1c6b288c39d",
+        "state": "uploaded",
+        "content_type": "application/x-apple-diskimage",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/RUFUS-Race-Manager-1.1.13-arm64.dmg"
+      },
+      {
+        "id": 824592805,
+        "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+        "bytes": 121225,
+        "digest": "sha256:97dce127a2ef7eeff8180554ef4f0ac2f4daa065f855fc5e27aa3ba30b49004b",
+        "state": "uploaded",
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap"
+      },
+      {
+        "id": 824592866,
+        "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+        "bytes": 121800871,
+        "digest": "sha256:913ac504d12b128593edb42c858b9a98863ed961f288918a74912ba24ce832c0",
+        "state": "uploaded",
+        "content_type": "application/x-apple-diskimage",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/RUFUS-Race-Manager-1.1.13-x64.dmg"
+      },
+      {
+        "id": 824593303,
+        "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+        "bytes": 128607,
+        "digest": "sha256:395fd15ee0865c0949124ff5177fe9c8423ccd1951e1e9f145bbd9a74e47085f",
+        "state": "uploaded",
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap"
+      },
+      {
+        "id": 824593394,
+        "name": "SHA256SUMS-MAC.txt",
+        "bytes": 698,
+        "digest": "sha256:a3f130c5cfa0b4e8605bad04e699de887afdbb8e8c3e7095e8b0e4d8f3829b58",
+        "state": "uploaded",
+        "content_type": "text/plain; charset=utf-8",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/SHA256SUMS-MAC.txt"
+      },
+      {
+        "id": 824593463,
+        "name": "latest-mac.yml",
+        "bytes": 530,
+        "digest": "sha256:ae76ac8efcae93a99487070a1a431276bff5e0eb3a06b788c5a26d4bfa12f0d4",
+        "state": "uploaded",
+        "content_type": "text/plain; charset=utf-8",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/untagged-6b402e049afab497cae3/latest-mac.yml"
+      }
+    ]
+  },
+  "oldAssetIds": {
+    "RELEASE-NOTES-1.1.13-MAC-EN.md": 824592243,
+    "RELEASE-SOURCES-1.1.13-MAC.json": 824592330,
+    "RUFUS-Race-Manager-1.1.13-arm64.dmg": 824592385,
+    "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap": 824592805,
+    "RUFUS-Race-Manager-1.1.13-x64.dmg": 824592866,
+    "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap": 824593303,
+    "SHA256SUMS-MAC.txt": 824593394,
+    "latest-mac.yml": 824593463
+  },
+  "expectedPreflightLatestId": 464624989,
+  "allowNewHide": false,
+  "allowReleaseCreate": false,
+  "allowTagWrite": false,
+  "allowMutationRetry": false,
+  "codeSha256": {
+    "continue_hidden.py": "b9b459e7c262956c2b7d7db30caeff0dbde4fb9025ae2161e19c628fe7a5644e",
+    "test_continue_hidden.py": "5ea0264b78f34f88776d5be2c3f7ee28cdea3cab8e260003881705b3c6fd9c24"
+  }
+}
