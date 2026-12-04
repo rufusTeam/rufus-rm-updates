@@ -1,0 +1,464 @@
+{
+  "schema": "rrm114-mac-new-release-v1",
+  "repository": "rufusTeam/rufus-rm-updates",
+  "version": "1.1.14",
+  "tag": "v1.1.14",
+  "operation": "createMacOnlyStableRelease",
+  "updatesTagTargetCommit": "7d8904aa62bcc9d2e3098a87755b5d89ffc81baf",
+  "expectedLatestReleaseId": 467024919,
+  "protectedRelease": {
+    "id": 467024919,
+    "tag_name": "v1.1.13",
+    "name": "RUFUS Race Manager 1.1.13",
+    "body": "# RUFUS Race Manager 1.1.13\n\n- Choose a participant-specific ranking segment in CLASSICAL races, including gun time for elite athletes within the overall classification.\n- Manage Wave starts in CLASSICAL and Time Trial races, with Wave groups and individual start times.\n- Clear international phone validation and accurate save status across participant editors, including when switching tabs.\n- Reliable Wave group management and participant editing in existing events, with legacy group memberships preserved.\n\nAvailable for the web app, Windows x64, and macOS Apple silicon and Intel.\n\nWindows also preserves newer participant edits while an earlier SAVE is acknowledged and keeps literal season/birth dates consistent across time zones.\n",
+    "draft": false,
+    "prerelease": false,
+    "immutable": false,
+    "target_commitish": "9a65a6a1803a7c24177ba44f90956356e0377cd5",
+    "created_at": "2026-12-01T20:06:20Z",
+    "published_at": "2026-12-03T08:36:14Z",
+    "html_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/tag/v1.1.13",
+    "assets": [
+      {
+        "id": 826297149,
+        "name": "RELEASE-NOTES-1.1.13-MAC-EN.md",
+        "size": 626,
+        "digest": "sha256:c7e2b41069e8558749f4064f184c4a788ff5c83253296fe7fca081f15bd3c6b9",
+        "state": "uploaded",
+        "content_type": "text/plain; charset=utf-8",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RELEASE-NOTES-1.1.13-MAC-EN.md",
+        "created_at": "2026-12-03T08:35:42Z",
+        "updated_at": "2026-12-03T08:35:42Z"
+      },
+      {
+        "id": 826297223,
+        "name": "RELEASE-SOURCES-1.1.13-MAC.json",
+        "size": 6415,
+        "digest": "sha256:9831db05b757850db618a70007680c2fe565937b3693ed5614d14343e52bc8e3",
+        "state": "uploaded",
+        "content_type": "application/json",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RELEASE-SOURCES-1.1.13-MAC.json",
+        "created_at": "2026-12-03T08:35:43Z",
+        "updated_at": "2026-12-03T08:35:44Z"
+      },
+      {
+        "id": 826297323,
+        "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg",
+        "size": 115378594,
+        "digest": "sha256:e873b3076e4bb23c3856db38ad595093ff89be774d3df2c368812f027b447ef0",
+        "state": "uploaded",
+        "content_type": "application/x-apple-diskimage",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RUFUS-Race-Manager-1.1.13-arm64.dmg",
+        "created_at": "2026-12-03T08:35:45Z",
+        "updated_at": "2026-12-03T08:35:51Z"
+      },
+      {
+        "id": 826298081,
+        "name": "RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+        "size": 121703,
+        "digest": "sha256:2a3000fac7e7f84dc08d50947dc80c42efbd98c273ef1d4aa53159b6dd6712c6",
+        "state": "uploaded",
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RUFUS-Race-Manager-1.1.13-arm64.dmg.blockmap",
+        "created_at": "2026-12-03T08:35:57Z",
+        "updated_at": "2026-12-03T08:35:58Z"
+      },
+      {
+        "id": 826298181,
+        "name": "RUFUS-Race-Manager-1.1.13-x64.dmg",
+        "size": 121789369,
+        "digest": "sha256:9026455d9848966079861df2042bb56075d3dfa016fa615aa418258ac66f89c0",
+        "state": "uploaded",
+        "content_type": "application/x-apple-diskimage",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RUFUS-Race-Manager-1.1.13-x64.dmg",
+        "created_at": "2026-12-03T08:35:59Z",
+        "updated_at": "2026-12-03T08:36:04Z"
+      },
+      {
+        "id": 826298736,
+        "name": "RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+        "size": 128033,
+        "digest": "sha256:4c43689f5d6e941dac619fa9244e4b9ba115f375ed9fce67ee23fd459d53b072",
+        "state": "uploaded",
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RUFUS-Race-Manager-1.1.13-x64.dmg.blockmap",
+        "created_at": "2026-12-03T08:36:09Z",
+        "updated_at": "2026-12-03T08:36:09Z"
+      },
+      {
+        "id": 826298841,
+        "name": "SHA256SUMS-MAC.txt",
+        "size": 698,
+        "digest": "sha256:ffd2bb2fb718cf3f33bfba687f68c1244aa690f86e40880c4ec3ca57767ee799",
+        "state": "uploaded",
+        "content_type": "text/plain; charset=utf-8",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/SHA256SUMS-MAC.txt",
+        "created_at": "2026-12-03T08:36:10Z",
+        "updated_at": "2026-12-03T08:36:11Z"
+      },
+      {
+        "id": 826298903,
+        "name": "latest-mac.yml",
+        "size": 530,
+        "digest": "sha256:b065956915f352f7cec4312993e2a4322dde9d9527e27d5f00b1c84def1b72be",
+        "state": "uploaded",
+        "content_type": "text/plain; charset=utf-8",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/latest-mac.yml",
+        "created_at": "2026-12-03T08:36:12Z",
+        "updated_at": "2026-12-03T08:36:12Z"
+      },
+      {
+        "id": 830987260,
+        "name": "RUFUS-Race-Manager-Setup-1.1.13.exe",
+        "size": 101373568,
+        "digest": "sha256:a6beb34a50db6529e4e81f408bd918f1d59aac87c5331e82ee9e0a0633fee976",
+        "state": "uploaded",
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RUFUS-Race-Manager-Setup-1.1.13.exe",
+        "created_at": "2026-12-04T07:23:52Z",
+        "updated_at": "2026-12-04T07:23:57Z"
+      },
+      {
+        "id": 830987536,
+        "name": "RUFUS-Race-Manager-Setup-1.1.13.exe.blockmap",
+        "size": 103839,
+        "digest": "sha256:edf4c3638791dbb9426890599e21295dbee51e25c7a5f0856fc8ac7f0db35471",
+        "state": "uploaded",
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RUFUS-Race-Manager-Setup-1.1.13.exe.blockmap",
+        "created_at": "2026-12-04T07:23:59Z",
+        "updated_at": "2026-12-04T07:23:59Z"
+      },
+      {
+        "id": 830987598,
+        "name": "RELEASE-NOTES-1.1.13-WINDOWS-EN.md",
+        "size": 942,
+        "digest": "sha256:52bb001c6c0108d6365e63cd5ecdadebe68be4fad6e835e182aea7d21d6e8eda",
+        "state": "uploaded",
+        "content_type": "text/markdown",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RELEASE-NOTES-1.1.13-WINDOWS-EN.md",
+        "created_at": "2026-12-04T07:24:01Z",
+        "updated_at": "2026-12-04T07:24:01Z"
+      },
+      {
+        "id": 830987667,
+        "name": "RELEASE-SOURCES-1.1.13-WINDOWS.json",
+        "size": 2896,
+        "digest": "sha256:f219d72b043c936621339736581a205ab7369bdef1689704707640b7e32ccf12",
+        "state": "uploaded",
+        "content_type": "application/json",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/RELEASE-SOURCES-1.1.13-WINDOWS.json",
+        "created_at": "2026-12-04T07:24:02Z",
+        "updated_at": "2026-12-04T07:24:03Z"
+      },
+      {
+        "id": 830987747,
+        "name": "SHA256SUMS-WINDOWS.txt",
+        "size": 493,
+        "digest": "sha256:b1fce514b14b16b1b1258261f8076bc064a21de7040bbc27a95af546328bfd9f",
+        "state": "uploaded",
+        "content_type": "text/plain",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/SHA256SUMS-WINDOWS.txt",
+        "created_at": "2026-12-04T07:24:04Z",
+        "updated_at": "2026-12-04T07:24:04Z"
+      },
+      {
+        "id": 830987814,
+        "name": "latest.yml",
+        "size": 368,
+        "digest": "sha256:f85cd85dbe1bdc3f71afe3c6c7842f04cb3beb04d1acd2a0e59a653fdbed40ac",
+        "state": "uploaded",
+        "content_type": "text/yaml",
+        "browser_download_url": "https://github.com/rufusTeam/rufus-rm-updates/releases/download/v1.1.13/latest.yml",
+        "created_at": "2026-12-04T07:24:05Z",
+        "updated_at": "2026-12-04T07:24:05Z"
+      }
+    ]
+  },
+  "sourcePins": {
+    "electron": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+    "rrm": "012150814a64f49846666197acc501150deb5923",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "s3Prefix": "https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/releases/1.1.14/mac-20261204-9bd8b28/",
+  "releaseNotes": "# RUFUS Race Manager 1.1.14\n\n- Participant editing preserves newer changes when a delayed save confirmation arrives.\n- Birth dates, season dates and category reference dates retain their calendar day across time zones.\n- Participant forms return to a clean state when a field is restored to its original value, including after invalid input.\n\nMac and web 1.1.14 include the save-confirmation and calendar-date improvements available in Windows 1.1.13, plus the participant-form clean-state correction.\n",
+  "macAssets": [
+    {
+      "name": "RELEASE-NOTES-1.1.14-MAC-EN.md",
+      "bytes": 502,
+      "sha256": "e3defb6dd50015af90c85ecdd249d26375c7314dc70cd7d71b379b5915bb206e"
+    },
+    {
+      "name": "RELEASE-SOURCES-1.1.14-MAC.json",
+      "bytes": 9537,
+      "sha256": "7a5f9718dfec2fb3aa8eb7f37c254982a694f93e1d32d3dd4d750db9d37e43fa"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-arm64.dmg",
+      "bytes": 115394077,
+      "sha256": "fff9e12fe9d6a499c57a3ec161ef5c545f9072e226d4d06925f8ca318bb12975"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-arm64.dmg.blockmap",
+      "bytes": 120018,
+      "sha256": "2e695723f28db60c439aa7df7b1dcc15410b514b0985514185113e3b62fbcba1"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-x64.dmg",
+      "bytes": 121844930,
+      "sha256": "2201ef4deeedd8e7e6b0d0e5d2269fe22cf07f89f37288fa95d62e972f3dd810"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-x64.dmg.blockmap",
+      "bytes": 128222,
+      "sha256": "d3c0606fbe4ef38bb805d9d54b433249bd06311049c74e5545fdeb4c68ac2dc7"
+    },
+    {
+      "name": "SHA256SUMS-MAC.txt",
+      "bytes": 698,
+      "sha256": "62fd00a996b9e719f346e33f566c28d5ee5815c02015114d43a83cf2fd466c02"
+    },
+    {
+      "name": "latest-mac.yml",
+      "bytes": 530,
+      "sha256": "5ddc4ba13cbd5c66a7ffc9c3e96fe2b5be429855360d6a9c2f30b6a024e638b5"
+    }
+  ],
+  "macQaAccepted": true,
+  "packageQaAccepted": true,
+  "webQaAccepted": true,
+  "productionFeatureQaAccepted": true,
+  "phoneValidationQaAccepted": true,
+  "legacyParticipantSaveQaAccepted": true,
+  "groupConfigurationQaAccepted": true,
+  "lateSaveAckQaAccepted": true,
+  "calendarDateQaAccepted": true,
+  "qaProof": {
+    "sourcePins": {
+      "electron": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+      "rrm": "012150814a64f49846666197acc501150deb5923",
+      "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+    },
+    "packageChecks": [
+      {
+        "architecture": "arm64",
+        "sourceCommit": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+        "environment": "production",
+        "version": "1.1.14",
+        "status": "PASS",
+        "signedNotarizedStapledGatekeeper": true,
+        "completeBackendStartup": true,
+        "nativePendingBodyReopenWithoutNetwork": true,
+        "dmgContentMatchesSignedApp": true,
+        "dmgBytes": 115394077,
+        "dmgSha256": "fff9e12fe9d6a499c57a3ec161ef5c545f9072e226d4d06925f8ca318bb12975",
+        "blockmapSha256": "2e695723f28db60c439aa7df7b1dcc15410b514b0985514185113e3b62fbcba1",
+        "signedRegressionCounts": {
+          "tests": 90,
+          "pass": 90,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "legacyRegressionCounts": {
+          "tests": 23,
+          "pass": 23,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "sdkWaveCases": 2,
+        "calendarUniqueCases": 22,
+        "calendarTimezones": [
+          "UTC",
+          "Europe/Madrid",
+          "America/Argentina/Buenos_Aires"
+        ],
+        "countsOverlapOtherGates": true,
+        "runtime": {
+          "electron": "25.9.8",
+          "node": "18.15.0",
+          "abi": "116",
+          "platform": "darwin",
+          "arch": "arm64",
+          "sqlite": true,
+          "powersync": "0.4.10/6c6f38a6"
+        },
+        "gateReceipts": {
+          "verify-mac-package": {
+            "receiptName": "production-arm64-verify-mac-package-20261204T103839313897Z.json",
+            "sha256": "8b60cdad17b9804d35b418ffad764da882d2eaa3a727d60e2a75b9f299480fc6"
+          },
+          "verify-dmg-content": {
+            "receiptName": "production-arm64-verify-dmg-content-20261204T103847195592Z.json",
+            "sha256": "545a5d2af5b036dada21b94a1cf9bc316ba7f208f4c62aff014190da47223bdb"
+          },
+          "verify-signed-regressions": {
+            "receiptName": "production-arm64-verify-signed-regressions-20261204T103851254809Z.json",
+            "sha256": "20e29a143675092bab48de806ffcdc9664eca89181e7360e559df4dfcba112f3"
+          },
+          "verify-signed-legacy-groups": {
+            "receiptName": "production-arm64-verify-signed-legacy-groups-20261204T103927544623Z.json",
+            "sha256": "a7db264fd2538ed43fd3b7da6a3d05acbe6b20309d3049fcfbeb8c70dacf7915"
+          },
+          "verify-signed-wave-calendar": {
+            "receiptName": "production-arm64-verify-signed-wave-calendar-20261204T103930474398Z.json",
+            "sha256": "41df8d737cd4c7e5b77394efa1013488ccf66d8e274d80befe38b012b5943f06"
+          }
+        },
+        "receiptSha256": "8b60cdad17b9804d35b418ffad764da882d2eaa3a727d60e2a75b9f299480fc6",
+        "executionScope": "Native ARM64 headless runtime"
+      },
+      {
+        "architecture": "x64",
+        "sourceCommit": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+        "environment": "production",
+        "version": "1.1.14",
+        "status": "PASS",
+        "signedNotarizedStapledGatekeeper": true,
+        "completeBackendStartup": true,
+        "nativePendingBodyReopenWithoutNetwork": true,
+        "dmgContentMatchesSignedApp": true,
+        "dmgBytes": 121844930,
+        "dmgSha256": "2201ef4deeedd8e7e6b0d0e5d2269fe22cf07f89f37288fa95d62e972f3dd810",
+        "blockmapSha256": "d3c0606fbe4ef38bb805d9d54b433249bd06311049c74e5545fdeb4c68ac2dc7",
+        "signedRegressionCounts": {
+          "tests": 90,
+          "pass": 90,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "legacyRegressionCounts": {
+          "tests": 23,
+          "pass": 23,
+          "fail": 0,
+          "cancelled": 0,
+          "skipped": 0,
+          "todo": 0
+        },
+        "sdkWaveCases": 2,
+        "calendarUniqueCases": 22,
+        "calendarTimezones": [
+          "UTC",
+          "Europe/Madrid",
+          "America/Argentina/Buenos_Aires"
+        ],
+        "countsOverlapOtherGates": true,
+        "runtime": {
+          "electron": "25.9.8",
+          "node": "18.15.0",
+          "abi": "116",
+          "platform": "darwin",
+          "arch": "x64",
+          "sqlite": true,
+          "powersync": "0.4.10/6c6f38a6"
+        },
+        "gateReceipts": {
+          "verify-mac-package": {
+            "receiptName": "production-x64-verify-mac-package-20261204T104546520325Z.json",
+            "sha256": "edd30a8a6e548fbd40c7b3d780bb36f82927afd4de9bb8466d6bce2dad27d6b4"
+          },
+          "verify-dmg-content": {
+            "receiptName": "production-x64-verify-dmg-content-20261204T104614291363Z.json",
+            "sha256": "e3645fcf6f805ab389717f23cb5b1b14086a507f2d0c2e7fce0336f9065a76b8"
+          },
+          "verify-signed-regressions": {
+            "receiptName": "production-x64-verify-signed-regressions-20261204T104617274123Z.json",
+            "sha256": "79f418e20b05b3535d9c6bd35d7d0ce758c95ab2649c6f3095ddf3bede4eefc4"
+          },
+          "verify-signed-legacy-groups": {
+            "receiptName": "production-x64-verify-signed-legacy-groups-20261204T104720525289Z.json",
+            "sha256": "8333089c6c8149f349e6f7a3228563d5b5c1f2251a63b5622b20f42474a0e518"
+          },
+          "verify-signed-wave-calendar": {
+            "receiptName": "production-x64-verify-signed-wave-calendar-20261204T104726289968Z.json",
+            "sha256": "c515d7f2535a67e1490ec6632f27733bd9bb5961cd743bda34e29826803dbf96"
+          }
+        },
+        "receiptSha256": "edd30a8a6e548fbd40c7b3d780bb36f82927afd4de9bb8466d6bce2dad27d6b4",
+        "executionScope": "Rosetta x64; no physical Intel or Intel GUI QA"
+      }
+    ],
+    "nativeVisual": {
+      "status": "PASS",
+      "architecture": "arm64",
+      "sourceCommit": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+      "version": "1.1.14",
+      "environment": "production",
+      "receiptName": "production-native-gui-acceptance.json",
+      "receiptSha256": "7cc9690b4fb2a060b099ce0d5ab5cfd03121e0bef25f373ad4bf816ad2ac31fd"
+    }
+  },
+  "rootGo": true,
+  "acceptanceEvidence": {
+    "assembly": {
+      "receiptName": "mac114-final-eight-assets-2026-12-04T105656912Z.json",
+      "sha256": "07cfeb2e4a121971df181bdfea19d1171f6c233ca4bb9b0299d93cb5fe27fab4"
+    },
+    "sources": {
+      "receiptName": "final-source-and-tool-review.json",
+      "sha256": "916a3d95bde4b773b013e8ec69d1f5390039ad6170966e308b3f6f493b51805c"
+    },
+    "phoneUi220": {
+      "receiptName": "phone-draft-source-qa.json",
+      "sha256": "ab71bc91ebda19ce7286d52baae67b3cb538623e849869f5de7434ad3d726fd3"
+    },
+    "stageRetained": {
+      "receiptName": "stage-final-retained-source-qa-20261204T102556829851Z.json",
+      "sha256": "c39ea3490cd69ce81b998f7d9bb9676f1706cadc3ae74f316348ef21b5de5bba"
+    },
+    "stageGui": {
+      "receiptName": "stage-final-native-gui-acceptance.json",
+      "sha256": "19a7f3d6ee50324770802f69c9404d2f76fe81b1e6af721569de20077e2dd9d6"
+    },
+    "productionGui": {
+      "receiptName": "production-native-gui-acceptance.json",
+      "sha256": "7cc9690b4fb2a060b099ce0d5ab5cfd03121e0bef25f373ad4bf816ad2ac31fd"
+    },
+    "stageWeb52": {
+      "receiptName": "web-stage-isolated-job52-2026-12-04T10-38-19-438Z.json",
+      "sha256": "dbef8902242600d801806a5bdfb90df78ad99516553436d7eade343d46d0d3ea"
+    },
+    "productionWeb103": {
+      "receiptName": "web-production-job103-2026-12-04T10-56-00-085Z.json",
+      "sha256": "846998cb623484fd7c865f272341716ff7c6902c622b24ae1943088f95af0d44"
+    },
+    "publicWebSmoke": {
+      "receiptName": "public-web-ui-smoke-final.json",
+      "sha256": "3c515a7adad612d7b574d6dd77005952c35b6e41ec9eb30a63c096fab53d18b7"
+    },
+    "readbackCounts": {
+      "rendererUI": 220,
+      "rendererUISuites": 12,
+      "webJestPerEnvironment": 289,
+      "webJestSuitesPerEnvironment": 19,
+      "signedGatesPerMacArchitecture": 5
+    },
+    "windows113ArtifactsRemainProtected": true,
+    "freshProtectedControls": {
+      "receiptName": "pre-go-controls-no-changes.json",
+      "sha256": "188ddebcc1cefb4fbe35b9221fe8de610fe6076acef1ca27971d535f0aeec11a"
+    },
+    "independentAssembly": {
+      "receiptName": "independent-final-assembly-review-20261204.json",
+      "sha256": "90508d4868e67627c4855d20a3b64f53ed212294a0ffcdd6d7e5322e93d0f7bc"
+    },
+    "independentAcceptance": {
+      "receiptName": "independent-proposed-acceptance-review-20261204.json",
+      "sha256": "a296d61234be74f9bbce04a3941babc7c630a5d17217927d1f08f48cc37ae32c"
+    }
+  },
+  "verificationLimits": [
+    "Mac x64 headless runtime through Rosetta; no physical Intel GUI acceptance.",
+    "Original13 to held14 to corrected14 installation sequence; both profile/body preservation steps verified. No profile rollback.",
+    "No fresh human Google/password login/logout or complete online updater installation repeated.",
+    "No ordinary upload HTTP ACK instrumented or customer queue recovery inferred.",
+    "No production participant SAVE, race readings/publications/resets/grants or fresh Race Cam capture generated.",
+    "Source platform exclusions retained and documented; scoped tests passed. No full-repository test/lint/typecheck pass claimed.",
+    "Additional clean-form correction beyond the two fixes already released for Windows1.1.13; no Windows rebuild."
+  ]
+}

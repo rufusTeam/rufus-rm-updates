@@ -1,0 +1,8 @@
+{
+  "status": "TARGET_REVIEWED_PENDING_FINAL_QA_NO_GO",
+  "repository": "rufusTeam/rufus-rm-updates",
+  "version": "1.1.14",
+  "branch": "refs/heads/codex/rrm1114-mac-publisher-20261204",
+  "updatesTagTargetCommit": "7d8904aa62bcc9d2e3098a87755b5d89ffc81baf",
+  "protectedReleaseId": 467024919
+}

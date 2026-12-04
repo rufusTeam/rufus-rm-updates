@@ -1,0 +1,17 @@
+{
+  "schema": "rrm114-mac-publication-go-v1",
+  "rootGoAfterQa": true,
+  "planSha256": "4fe22870357d7af8904717509f82e1d85ccfb07c9bc307c48e0b1f403356ed21",
+  "sourcePins": {
+    "electron": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+    "rrm": "012150814a64f49846666197acc501150deb5923",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "acceptanceSha256": "c4738a9f6181854fb9dbc2170536f7276b00fcc53fc1e766fe9bb37e64899249",
+  "codeSha256": {
+    "publish_mac.py": "68287e0db80c20feea8251b516a50937ade673dd7066464268816633642747e4",
+    "test_publication.py": "233b7d6e3414908d46933bfe42476df25b6f565213ea1923e183111ebecfdb42",
+    "build_plan.py": "bd55a7c6511b07ecee149e04341bb615bb023002048a066e8cf50bd19eb79fc5",
+    "publication-config.json": "d08b27f5755f4a2158c0903ce2c135d51c0c447479bb5bb5c2644b67db93349a"
+  }
+}

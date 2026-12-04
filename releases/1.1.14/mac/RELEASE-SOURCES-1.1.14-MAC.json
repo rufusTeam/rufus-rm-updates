@@ -1,0 +1,244 @@
+{
+  "schema": "rrm-mac-release-sources-v1",
+  "version": "1.1.14",
+  "environment": "production",
+  "generatedAtUtc": "2026-12-04T10:56:56.912Z",
+  "buildSources": {
+    "electron": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+    "rrm": "012150814a64f49846666197acc501150deb5923",
+    "backend": "704de539053d43a584ac5de4663aff4237ce749c"
+  },
+  "sharedPackageTrees": {
+    "rufus-constants": "cbac7f913415ee226dff11a59502c90b85106c39",
+    "rrm-passings-core": "a6bf884209e6adc55116e909caa7275b21706063",
+    "rrm-rankings-core": "fd2e86a5c7b3538e35d7f074007351bb6250c4f2",
+    "rufus-entitlements": "7138d45b39a2a4227eba51a05e53b38c41181ea5"
+  },
+  "macQaAccepted": true,
+  "packageChecks": [
+    {
+      "architecture": "arm64",
+      "sourceCommit": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+      "environment": "production",
+      "version": "1.1.14",
+      "status": "PASS",
+      "signedNotarizedStapledGatekeeper": true,
+      "completeBackendStartup": true,
+      "nativePendingBodyReopenWithoutNetwork": true,
+      "dmgContentMatchesSignedApp": true,
+      "dmgBytes": 115394077,
+      "dmgSha256": "fff9e12fe9d6a499c57a3ec161ef5c545f9072e226d4d06925f8ca318bb12975",
+      "blockmapSha256": "2e695723f28db60c439aa7df7b1dcc15410b514b0985514185113e3b62fbcba1",
+      "signedRegressionCounts": {
+        "tests": 90,
+        "pass": 90,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "legacyRegressionCounts": {
+        "tests": 23,
+        "pass": 23,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "sdkWaveCases": 2,
+      "calendarUniqueCases": 22,
+      "calendarTimezones": [
+        "UTC",
+        "Europe/Madrid",
+        "America/Argentina/Buenos_Aires"
+      ],
+      "countsOverlapOtherGates": true,
+      "runtime": {
+        "electron": "25.9.8",
+        "node": "18.15.0",
+        "abi": "116",
+        "platform": "darwin",
+        "arch": "arm64",
+        "sqlite": true,
+        "powersync": "0.4.10/6c6f38a6"
+      },
+      "gateReceipts": {
+        "verify-mac-package": {
+          "receiptName": "production-arm64-verify-mac-package-20261204T103839313897Z.json",
+          "sha256": "8b60cdad17b9804d35b418ffad764da882d2eaa3a727d60e2a75b9f299480fc6"
+        },
+        "verify-dmg-content": {
+          "receiptName": "production-arm64-verify-dmg-content-20261204T103847195592Z.json",
+          "sha256": "545a5d2af5b036dada21b94a1cf9bc316ba7f208f4c62aff014190da47223bdb"
+        },
+        "verify-signed-regressions": {
+          "receiptName": "production-arm64-verify-signed-regressions-20261204T103851254809Z.json",
+          "sha256": "20e29a143675092bab48de806ffcdc9664eca89181e7360e559df4dfcba112f3"
+        },
+        "verify-signed-legacy-groups": {
+          "receiptName": "production-arm64-verify-signed-legacy-groups-20261204T103927544623Z.json",
+          "sha256": "a7db264fd2538ed43fd3b7da6a3d05acbe6b20309d3049fcfbeb8c70dacf7915"
+        },
+        "verify-signed-wave-calendar": {
+          "receiptName": "production-arm64-verify-signed-wave-calendar-20261204T103930474398Z.json",
+          "sha256": "41df8d737cd4c7e5b77394efa1013488ccf66d8e274d80befe38b012b5943f06"
+        }
+      },
+      "receiptSha256": "8b60cdad17b9804d35b418ffad764da882d2eaa3a727d60e2a75b9f299480fc6",
+      "executionScope": "Native ARM64 headless runtime"
+    },
+    {
+      "architecture": "x64",
+      "sourceCommit": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+      "environment": "production",
+      "version": "1.1.14",
+      "status": "PASS",
+      "signedNotarizedStapledGatekeeper": true,
+      "completeBackendStartup": true,
+      "nativePendingBodyReopenWithoutNetwork": true,
+      "dmgContentMatchesSignedApp": true,
+      "dmgBytes": 121844930,
+      "dmgSha256": "2201ef4deeedd8e7e6b0d0e5d2269fe22cf07f89f37288fa95d62e972f3dd810",
+      "blockmapSha256": "d3c0606fbe4ef38bb805d9d54b433249bd06311049c74e5545fdeb4c68ac2dc7",
+      "signedRegressionCounts": {
+        "tests": 90,
+        "pass": 90,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "legacyRegressionCounts": {
+        "tests": 23,
+        "pass": 23,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      },
+      "sdkWaveCases": 2,
+      "calendarUniqueCases": 22,
+      "calendarTimezones": [
+        "UTC",
+        "Europe/Madrid",
+        "America/Argentina/Buenos_Aires"
+      ],
+      "countsOverlapOtherGates": true,
+      "runtime": {
+        "electron": "25.9.8",
+        "node": "18.15.0",
+        "abi": "116",
+        "platform": "darwin",
+        "arch": "x64",
+        "sqlite": true,
+        "powersync": "0.4.10/6c6f38a6"
+      },
+      "gateReceipts": {
+        "verify-mac-package": {
+          "receiptName": "production-x64-verify-mac-package-20261204T104546520325Z.json",
+          "sha256": "edd30a8a6e548fbd40c7b3d780bb36f82927afd4de9bb8466d6bce2dad27d6b4"
+        },
+        "verify-dmg-content": {
+          "receiptName": "production-x64-verify-dmg-content-20261204T104614291363Z.json",
+          "sha256": "e3645fcf6f805ab389717f23cb5b1b14086a507f2d0c2e7fce0336f9065a76b8"
+        },
+        "verify-signed-regressions": {
+          "receiptName": "production-x64-verify-signed-regressions-20261204T104617274123Z.json",
+          "sha256": "79f418e20b05b3535d9c6bd35d7d0ce758c95ab2649c6f3095ddf3bede4eefc4"
+        },
+        "verify-signed-legacy-groups": {
+          "receiptName": "production-x64-verify-signed-legacy-groups-20261204T104720525289Z.json",
+          "sha256": "8333089c6c8149f349e6f7a3228563d5b5c1f2251a63b5622b20f42474a0e518"
+        },
+        "verify-signed-wave-calendar": {
+          "receiptName": "production-x64-verify-signed-wave-calendar-20261204T104726289968Z.json",
+          "sha256": "c515d7f2535a67e1490ec6632f27733bd9bb5961cd743bda34e29826803dbf96"
+        }
+      },
+      "receiptSha256": "edd30a8a6e548fbd40c7b3d780bb36f82927afd4de9bb8466d6bce2dad27d6b4",
+      "executionScope": "Rosetta x64; no physical Intel or Intel GUI QA"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-arm64.dmg",
+      "bytes": 115394077,
+      "sha256": "fff9e12fe9d6a499c57a3ec161ef5c545f9072e226d4d06925f8ca318bb12975"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-arm64.dmg.blockmap",
+      "bytes": 120018,
+      "sha256": "2e695723f28db60c439aa7df7b1dcc15410b514b0985514185113e3b62fbcba1"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-x64.dmg",
+      "bytes": 121844930,
+      "sha256": "2201ef4deeedd8e7e6b0d0e5d2269fe22cf07f89f37288fa95d62e972f3dd810"
+    },
+    {
+      "name": "RUFUS-Race-Manager-1.1.14-x64.dmg.blockmap",
+      "bytes": 128222,
+      "sha256": "d3c0606fbe4ef38bb805d9d54b433249bd06311049c74e5545fdeb4c68ac2dc7"
+    }
+  ],
+  "installedMacQa": {
+    "status": "PASS",
+    "architecture": "arm64",
+    "sourceCommit": "9bd8b284f525a7c6a63a57ec02d9f3e936345e7b",
+    "version": "1.1.14",
+    "environment": "production",
+    "receiptName": "production-native-gui-acceptance.json",
+    "receiptSha256": "7cc9690b4fb2a060b099ce0d5ab5cfd03121e0bef25f373ad4bf816ad2ac31fd"
+  },
+  "sourceQaEvidence": [
+    {
+      "receiptName": "final-source-and-tool-review.json",
+      "sha256": "916a3d95bde4b773b013e8ec69d1f5390039ad6170966e308b3f6f493b51805c"
+    },
+    {
+      "receiptName": "phone-draft-source-qa.json",
+      "sha256": "ab71bc91ebda19ce7286d52baae67b3cb538623e849869f5de7434ad3d726fd3"
+    },
+    {
+      "receiptName": "stage-final-native-gui-acceptance.json",
+      "sha256": "19a7f3d6ee50324770802f69c9404d2f76fe81b1e6af721569de20077e2dd9d6"
+    },
+    {
+      "receiptName": "stage-final-retained-source-qa-20261204T102556829851Z.json",
+      "sha256": "c39ea3490cd69ce81b998f7d9bb9676f1706cadc3ae74f316348ef21b5de5bba"
+    },
+    {
+      "receiptName": "web-stage-isolated-job52-2026-12-04T10-38-19-438Z.json",
+      "sha256": "dbef8902242600d801806a5bdfb90df78ad99516553436d7eade343d46d0d3ea"
+    }
+  ],
+  "webQaEvidence": {
+    "receiptName": "web-production-job103-2026-12-04T10-56-00-085Z.json",
+    "sha256": "846998cb623484fd7c865f272341716ff7c6902c622b24ae1943088f95af0d44"
+  },
+  "s3VersionedPrefix": "https://rufus-electron-app-downloads.s3.us-east-1.amazonaws.com/releases/1.1.14/mac-20261204-9bd8b28/",
+  "windowsBaseline": {
+    "version": "1.1.13",
+    "sharedCorrections": [
+      "participant editor late-save acknowledgement",
+      "literal calendar dates"
+    ],
+    "additionalMacWebCorrections": [
+      "participant-form clean state after restoring original values"
+    ],
+    "completeEquivalenceClaimed": false,
+    "windowsArtifactsChanged": false
+  },
+  "cloudBackendReference": {
+    "sourceCommit": "704de539053d43a584ac5de4663aff4237ce749c",
+    "sourcePinDoesNotAttestEffectiveDeployment": true,
+    "newDeploymentRequiredForThisRelease": false
+  },
+  "limitations": [
+    "x64 checks run through Rosetta on Apple silicon; no physical Intel or Intel GUI acceptance is claimed.",
+    "Synthetic package fixtures do not establish a customer queue recovery or measured ordinary upload ACK.",
+    "The90 regression,23 legacy,2 SDK and22 calendar cases overlap other gates; timezone repeats are not new unique cases.",
+    "No full-repository test/lint pass, new production race readings/publications/resets, fresh camera capture or complete online updater installation is inferred.",
+    "This local assembly does not deploy web, backend-2, Journey, layers, MCP or modify Windows artifacts."
+  ]
+}
